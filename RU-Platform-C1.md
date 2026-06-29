@@ -33,9 +33,8 @@ C1-диаграмма показывает **Enterprise Data, ML and AI Platform
 Такой уровень описания помогает отделить саму платформу от ее окружения и зафиксировать, какие внешние зависимости и потребители учитываются при дальнейшем проектировании.
 ---
 ### Диаграмма
-## Диаграмма
 
-![C1 — системный контекст платформы](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-%D0%A11.svg)
+[![C1 — системный контекст платформы](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-%D0%A11.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-%D0%A11.svg)
 
 ### Описание объектов 
 
