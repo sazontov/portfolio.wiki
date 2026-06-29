@@ -1,31 +1,37 @@
 # Yuriy Sazontov Architecture Portfolio
 
-Enterprise Data, ML and AI Architecture Portfolio.
+## English
 
-This wiki contains architecture materials, diagrams, and design notes about enterprise data platforms, ML/AI platforms, AI agents, RAG, Profile 360, MLOps, and data governance.
+Welcome to my architecture portfolio.
 
----
+My name is Yuriy Sazontov. I have more than 25 years of experience in IT, including more than 20 years of active work with data: data warehouses, analytical platforms, data integration, data quality, metadata management, and enterprise data products.
 
-## Choose language
+Since 2015, I have also been actively working with machine learning and artificial intelligence. My experience covers applied analytics, ML models, MLOps, GenAI, RAG, AI assistants, AI agents, and the architecture of enterprise AI platforms.
 
-- [Русская версия](RU-Home)
-- [English version](EN-Home)
+This wiki was created to share my architectural vision and approach through reference and obfuscated architecture models. The materials are generalized and do not disclose confidential information, but they reflect real architectural thinking, design patterns, decomposition principles, and practical experience.
 
----
+When preparing architecture models, I primarily use the C4 approach: from system context and containers to component decomposition, integration boundaries, data flows, runtime environments, and platform capabilities.
 
-## Main topics
+My professional focus is the design of complex enterprise platforms at the intersection of data, analytics, ML, GenAI, and AI agent systems. I use architecture as a tool to align business goals, engineering decisions, data and AI capabilities, security requirements, operational constraints, and long-term platform evolution.
 
-- Enterprise Data, ML and AI Platform
-- AI Agents Runtime
-- AI Automation Runtime
-- Profile 360
-- Search & RAG Builder
-- Computational Services Runtime
-- Data Governance and Metadata Management
+- [CV in English](EN-Resume)
+- [English portfolio](EN-Home)
 
 ---
 
-## Author
+## Русский
 
-**Yuriy Sazontov**  
-Enterprise Data, ML and AI Architect
+Добро пожаловать в мое архитектурное портфолио.
+
+Меня зовут Юрий Сазонтов. Я более 25 лет работаю в IT, из них более 20 лет активно занимаюсь данными: хранилищами данных, аналитическими платформами, интеграцией данных, качеством данных, управлением метаданными и корпоративными data-продуктами.
+
+С 2015 года я также активно занимаюсь машинным обучением и искусственным интеллектом. Мой опыт включает прикладную аналитику, ML-модели, MLOps, GenAI, RAG, AI-ассистентов, AI-агентов и архитектуру корпоративных AI-платформ.
+
+Эта wiki создана для того, чтобы рассказать о моем видении и подходах к построению архитектуры через референсные и обфусцированные архитектурные модели. Материалы обобщены и не раскрывают конфиденциальную информацию, но отражают реальное архитектурное мышление, проектные паттерны, принципы декомпозиции и практический опыт.
+
+При подготовке архитектурных моделей я преимущественно использую C4-подход: от системного контекста и контейнеров до компонентной декомпозиции, интеграционных границ, потоков данных, runtime-контуров и платформенных возможностей.
+
+Моя профессиональная область — проектирование сложных корпоративных платформ на стыке данных, аналитики, ML, GenAI и AI-агентных систем. Я рассматриваю архитектуру как инструмент согласования бизнес-целей, инженерных решений, data/AI-возможностей, требований безопасности, эксплуатационных ограничений и долгосрочной эволюции платформы.
+
+- [Резюме на русском](RU-Resume)
+- [Русская версия портфолио](RU-Home)
