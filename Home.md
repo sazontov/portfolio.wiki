@@ -14,7 +14,7 @@ When preparing architecture models, I primarily use the C4 approach: from system
 
 My professional focus is the design of complex enterprise platforms at the intersection of data, analytics, ML, GenAI, and AI agent systems. I use architecture as a tool to align business goals, engineering decisions, data and AI capabilities, security requirements, operational constraints, and long-term platform evolution.
 
-- [CV in English](EN-Resume)
+- [CV in English](https://hh.ru/resume/3f1103adff0b3e75b40039ed1f4c653769536c)
 - [English portfolio](EN-Home)
 
 ---
@@ -33,5 +33,5 @@ My professional focus is the design of complex enterprise platforms at the inter
 
 Моя профессиональная область — проектирование сложных корпоративных платформ на стыке данных, аналитики, ML, GenAI и AI-агентных систем. Я рассматриваю архитектуру как инструмент согласования бизнес-целей, инженерных решений, data/AI-возможностей, требований безопасности, эксплуатационных ограничений и долгосрочной эволюции платформы.
 
-- [Резюме на русском](RU-Resume)
+- [Резюме на русском](https://hh.ru/resume/31b4f802ff02d5b52a0039ed1f70524d4e4a4f)
 - [Русская версия портфолио](RU-Home)
