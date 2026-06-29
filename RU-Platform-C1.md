@@ -35,9 +35,7 @@ C1-диаграмма показывает **Enterprise Data, ML and AI Platform
 ---
 ### Диаграмма
 
-<a href="https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg" target="_blank">
-  <img src="https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg" alt="C1 — системный контекст платформы">
-</a>
+[![C1 — системный контекст платформы](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg)
 
 ### Описание объектов 
 
