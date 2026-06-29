@@ -8,7 +8,7 @@
 ## RU
 
 - [Главная](RU-Home)
-- [Enterprise Data, ML and AI Platform](RU-Enterprise-Data-ML-AI-Platform)
+- [Контекст платформы данных, ML и AI](RU-Platform-C1)
 - [AI Agents Runtime](RU-AI-Agents-Runtime)
 - [Profile 360](RU-Profile-360)
 - [Search & RAG Builder](RU-Search-RAG-Builder)
