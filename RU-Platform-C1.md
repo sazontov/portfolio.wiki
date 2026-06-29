@@ -35,7 +35,11 @@ C1-диаграмма показывает **Enterprise Data, ML and AI Platform
 ---
 
 ## Диаграмма
-![alt](url)
+<img width="2055" height="3513" alt="Platform-С1" src="https://github.com/user-attachments/assets/fa3e0329-6fbe-4bc6-ba9d-6c496c520b67" />
+
+
+
+![alt](https://github.com/user-attachments/assets/fa3e0329-6fbe-4bc6-ba9d-6c496c520b67)
 ## Описание объектов 
 
 ## Описание связей
