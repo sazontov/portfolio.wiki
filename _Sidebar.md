@@ -17,7 +17,7 @@
 ## EN
 
 - [Home](EN-Home)
-- [Enterprise Data, ML and AI Platform](EN-Enterprise-Data-ML-AI-Platform)
+- [Context of the Data, ML and AI Platform](EN-Platform-C1)
 - [AI Agents Runtime](EN-AI-Agents-Runtime)
 - [Profile 360](EN-Profile-360)
 - [Search & RAG Builder](EN-Search-RAG-Builder)
