@@ -35,7 +35,7 @@ C1-диаграмма показывает **Enterprise Data, ML and AI Platform
 ---
 
 ## Диаграмма
-![C1 диаграмма](https://github.com/user-attachments/assets/fa3e0329-6fbe-4bc6-ba9d-6c496c520b67)
+![alt](url)
 ## Описание объектов 
 
 ## Описание связей
