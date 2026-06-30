@@ -1,5 +1,5 @@
----
-- [Welcome / Добро пожаловать](Home)
+
+[Welcome / Добро пожаловать](Home)
 ---
 ## Language
 
