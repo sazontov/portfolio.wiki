@@ -95,3 +95,10 @@ This context makes it possible to show:
 - how architecture can be developed from business context to component decomposition.
 
 All models in this portfolio are reference and obfuscated models. They do not disclose confidential information, but they reflect a practical approach to designing complex enterprise Data, ML and AI platforms.
+
+---
+<p align="center">
+
+[← Назад](RU-PREVIOUS-PAGE) | [Далее →](RU-NEXT-PAGE)
+
+</p>
