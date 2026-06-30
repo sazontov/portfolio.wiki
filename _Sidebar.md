@@ -9,7 +9,7 @@
 
 ## RU
 
-- [Кейс MedIntegra](%D0%9A%D0%B5%D0%B9%D1%81-MedIntegra)
+- [Кейс MedIntegra](Кейс-MedIntegra)
   - [Контекст платформы данных, ML и AI](Контекст-платформы-данных,-ML-и-AI)
   - [AI Agents Runtime](RU-AI-Agents-Runtime)
   - [Profile 360](RU-Profile-360)
