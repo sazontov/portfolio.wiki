@@ -18,7 +18,7 @@
 
 ## EN
 
-- [MedIntegra Case](EN-Home)
+- [MedIntegra Case](MedIntegra-Case)
   - [Context of the Data, ML and AI Platform](EN-Platform-C1)
   - [AI Agents Runtime](EN-AI-Agents-Runtime)
   - [Profile 360](EN-Profile-360)
