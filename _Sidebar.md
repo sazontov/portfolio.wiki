@@ -1,4 +1,4 @@
-- [Welkome / Добро пожаловать](Home)
+[Welkome / Добро пожаловать](Home)
 ---
 ## Language
 
