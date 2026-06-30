@@ -1,4 +1,4 @@
-# Fictional Company for Reference Architectures
+## Fictional Company for Reference Architectures
 
 In this portfolio, I use a fictional company called **MedIntegra** — a medical services integrator created to demonstrate reference and obfuscated architecture models.
 
