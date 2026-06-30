@@ -1,5 +1,3 @@
-# Контекст платформы данных, ML и AI
-
 Эта страница описывает C1-уровень архитектуры **Enterprise Data, ML and AI Platform** для вымышленного интегратора медицинских услуг **MedIntegra**.
 
 [![C1 — системный контекст платформы](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg)
