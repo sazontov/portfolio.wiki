@@ -112,3 +112,7 @@ Thus, the C1 diagram captures the place of the platform in the MedIntegra corpor
 The C1 diagram captures the platform boundary and its external environment. The next level of description is the **C2 / Container diagram**.
 
 At the C2 level, the **Enterprise Data, ML and AI Platform** is decomposed into a set of internal containers, layers and runtime contours. This level shows which major parts the platform consists of, what responsibilities each layer has and how data, metadata, ML/AI services and AI capabilities flow through the internal architecture.
+
+---
+
+<p align="center"><a href="MedIntegra-Case">← Back</a> &nbsp;|&nbsp; <a href="Containers-of-the-Data,-ML-and-AI-Platform">Next →</a></p>
