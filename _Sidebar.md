@@ -2,14 +2,14 @@
 ---
 ## Language
 
-- [Русский](RU-Home)
+- [Русский](%D0%9A%D0%B5%D0%B9%D1%81-MedIntegra)
 - [English](EN-Home)
 
 ---
 
 ## RU
 
-- [Кейс MedIntegra](RU-Home)
+- [Кейс MedIntegra](%D0%9A%D0%B5%D0%B9%D1%81-MedIntegra)
   - [Контекст платформы данных, ML и AI](RU-Platform-C1)
   - [AI Agents Runtime](RU-AI-Agents-Runtime)
   - [Profile 360](RU-Profile-360)
