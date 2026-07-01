@@ -168,13 +168,11 @@ Thus, the C2 diagram answers the question of why the platform is divided into la
 | 70 | 149                         | 15          | Partner Workspace                   | 3.12        | Access Layer                        | Retrieval of partner profiles, ratings, demand metrics, scores, recommendations, AI assistent data                                                                                                                                                                             | REST API, S3 API, OpenSearch API, HTTPS, mTLS                                                                                           |
 | 71 | 150                         | 16          | CRM                                 | 3.12        | Access Layer                        | Retrieval of CRM profiles, interaction summaries,  scores, segments, recommendations, AI assistent data                                                                                                                                                                        | REST API, Kafka Protocol, OpenSearch API, ClickHouse HTTP API, HTTPS, mTLS                                                              |
 
----
+## Transition to C3 Overall Platform Component Model
 
-## Transition to the helicopter view
+The C2 diagram shows the Platform at the level of major layers and containers. The next page moves to the **C3 Overall Platform Component Model**: a more detailed representation that reveals the internal structure of the layers, key components, services, stores, runtime parts, pipelines, AI components, user tools, external dependencies and the main relationships between them.
 
-The C2 diagram shows the platform at the level of major layers and containers. The next page does not move directly to the C3 level. Instead, it provides a **helicopter view of the full detailed platform architecture**.
-
-The helicopter view is needed to show the overall architectural scope as a whole: the main layers, internal containers, key services, runtime parts, stores, pipelines, AI components, user tools, external dependencies and the main relationships between them on a single detailed diagram. This is an intermediate view between the C2 level and further decomposition: it helps to see the scale of the platform, the density of integrations and the place of each architectural block before moving to separate detailed diagrams.
+The C3 Overall Platform Component Model is needed to show the full architectural scope as a whole on a single detailed diagram. It shows not only the major containers from C2, but also their internal component structure: which services participate in data ingestion, storage, processing, data product creation, delivery, metadata management, ML/AI, agent automation, access and observability. This general C3 view helps to understand the scale of the Platform, the density of integrations and the place of each architectural block before moving to more focused detailed diagrams of individual layers and runtime scenarios.
 
 ---
 
