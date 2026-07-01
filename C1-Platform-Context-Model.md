@@ -115,4 +115,4 @@ At the C2 level, the **Enterprise Data, ML and AI Platform** is decomposed into 
 
 ---
 
-<p align="center"><a href="MedIntegra-Case-and-Data,-ML-and-AI-Platform">← Back</a> &nbsp;|&nbsp; <a href="C1-Platform-Context-Model">Next →</a></p>
+<p align="center"><a href="MedIntegra-Case-and-Data,-ML-and-AI-Platform">← Back</a> &nbsp;|&nbsp; <a href="C2-Platform-Container-Model">Next →</a></p>
