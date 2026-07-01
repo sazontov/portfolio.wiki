@@ -3,19 +3,19 @@
 ---
 ## Language
 
-- [English](MedIntegra-Case)
-- [Русский](Кейс-MedIntegra)
+- [English](MedIntegra-Case-and-Data,-ML-and-AI-Platform)
+- [Русский](Кейс-MedIntegra-и-Платформа-данных,-ML-и-AI)
 
 ---
 
 ## EN
 
-- [MedIntegra Case](MedIntegra-Case)
-  - [Context of the Data, ML and AI Platform](Context-of-the-Data,-ML-and-AI-Platform)
-  - [Containers of the Data, ML and AI Platform](Containers-of-the-Data,-ML-and-AI-Platform)
+- [MedIntegra Case and Data, ML and AI Platform](MedIntegra-Case-and-Data,-ML-and-AI-Platform)
+  - [C1 Platform Context Model](C1-Platform-Context-Model)
+  - [C2 Platform Container Model](C2-Platform-Container-Model)
 
 ## RU
 
-- [Кейс MedIntegra](Кейс-MedIntegra)
-  - [Контекст платформы данных, ML и AI](Контекст-платформы-данных,-ML-и-AI)
-  - [Контейнеры платформы данных, ML и AI](Контейнеры-платформы-данных,-ML-и-AI)
+- [Кейс MedIntegra и Платформа данных, ML и AI](Кейс-MedIntegra-и-Платформа-данных,-ML-и-AI)
+  - [C1 Контекстная модель Платформы](C1-Контекстная-модель-Платформы)
+  - [C2 Контейнерная модель Платформы](C2-Контейнерная-модель-Платформы)
