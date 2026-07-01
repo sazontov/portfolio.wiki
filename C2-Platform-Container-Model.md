@@ -178,4 +178,4 @@ The helicopter view is needed to show the overall architectural scope as a whole
 
 ---
 
-<p align="center"><a href="C1-Platform-Context-Model">← Back</a> &nbsp;|&nbsp; <a href="#">Next →</a></p>
+<p align="center"><a href="C1-Platform-Context-Model">← Back</a> &nbsp;|&nbsp; <a href="C3-Overall-Platform-Component-Model">Next →</a></p>
