@@ -98,4 +98,4 @@ MedIntegra предоставляет набор взаимосвязанных 
 
 ---
 
-<p align="center"><a href="Home">← Назад</a> &nbsp;|&nbsp; <a href="Контекст-платформы-данных,-ML-и-AI">Далее →</a></p>
+<p align="center"><a href="Home">← Назад</a> &nbsp;|&nbsp; <a href="C1-Контекстная-модель-Платформы">Далее →</a></p>
