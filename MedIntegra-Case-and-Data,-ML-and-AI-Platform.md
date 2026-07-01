@@ -98,4 +98,4 @@ All models in this portfolio are reference and obfuscated models. They do not di
 
 ---
 
-<p align="center"><a href="Home">← Back</a> &nbsp;|&nbsp; <a href="Context-of-the-Data,-ML-and-AI-Platform">Next →</a></p>
+<p align="center"><a href="Home">← Back</a> &nbsp;|&nbsp; <a href="C1-Platform-Context-Model">Next →</a></p>
