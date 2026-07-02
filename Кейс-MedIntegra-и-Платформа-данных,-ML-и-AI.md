@@ -21,6 +21,9 @@
 
 ## Роль Платформы данных, ML и AI
 
+[![C1 — бизнес контекст **MedIntegra**](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)
+
+[Открыть диаграмму в полном размере](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)
 
 ## Важное примечание
 Все архитектурные модели в портфолио являются референсными, они не раскрывают конфиденциальную информацию, но отражают практический подход к проектированию сложных корпоративных Data, ML and AI платформ
