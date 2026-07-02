@@ -23,7 +23,7 @@
 
 Платформа данных, ML и AI показана в ядре кольцевой модели MedIntegra. Диаграмма отражает ее назначение: быть общим технологическим основанием для сервисов, данных, ML-моделей и AI-сценариев компании.
 
-[![C1 — бизнес контекст **MedIntegra**](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)
+[![Бизнес контекст **MedIntegra**](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)
 
 [Открыть диаграмму в полном размере](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)
 
