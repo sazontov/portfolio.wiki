@@ -1,100 +1,53 @@
-## Fictional Company for Reference Architectures
+## Fictional Company for Reference Architecture
 
-In this portfolio, I use a fictional company called **MedIntegra** — a medical services integrator created to demonstrate reference and obfuscated architecture models.
+In this portfolio, I use a fictional company called MedIntegra — a medical services integrator created to demonstrate a reference architecture for an Enterprise Data, ML and AI Platform.
 
-MedIntegra is not a real organization. It is a fictional business model that makes it easier to show the architecture of a modern healthcare company: digital services for patients, doctors, partners, and corporate clients; integration with healthcare providers; medical data management; analytics; ML/AI; and AI agent systems.
+MedIntegra is not a real organization. It is a fictional business model of a medical services integrator, used to describe the architecture of a modern digital company within a specific business domain. Without such a domain, the architecture discussion would be too abstract.
 
-## About the Company
+The healthcare domain was selected because it provides a rich variety of data, delivery patterns, processing scenarios, anonymization and masking requirements, machine learning systems, AI systems, prediction use cases, enterprise agentic AI capabilities.
 
-**MedIntegra** is a digital integrator of medical services. The company is not limited to a single clinic or a single application. It combines several business areas: appointment booking, remote consultations, medical records, remote patient monitoring, corporate healthcare programs, a partner network of clinics and laboratories, and digital commerce for medical services.
+The architecture models of the Data, ML and AI Platform are also applicable to other domains, such as banking, natural resources, cybersecurity, other industries.
 
-In this model, the company acts as a link between patients, doctors, healthcare partners, corporate clients, and internal operational teams. Its value is not based only on providing individual medical services, but also on managing the digital environment around these services: data, processes, recommendations, quality, customer experience, and operational efficiency.
+MedIntegra operates across several business areas, providing services such as:
 
-## Business Domain
+- appointment booking with doctors and clinics
+- telemedicine
+- medical document management
+- remote patient monitoring using smart devices and wellness recommendations
+- corporate healthcare program sales
+- partner network management for clinics and laboratories
+- digital commerce for medical services through a marketplace
 
-MedIntegra operates at the intersection of healthcare, digital services, data, and artificial intelligence.
+In this model, MedIntegra acts as a connecting layer between patients, doctors, healthcare partners, corporate clients, internal operational teams. Its value is built around managing the digital environment around these services: data, processes, recommendations, quality, customer experience, operational efficiency.
 
-Main business areas:
+## Role of the Data, ML and AI Platform
 
-- organizing patient access to medical services;
-- booking appointments, diagnostics, laboratory tests, and consultations;
-- providing remote consultations;
-- managing and processing medical documents;
-- remote patient monitoring;
-- managing corporate healthcare programs;
-- connecting and supporting a partner network of clinics, laboratories, and specialists;
-- promoting, selling, and selecting medical services, packages, and programs;
-- analytics, personalization, recommendations, and data-driven decision support.
+The Data, ML and AI Platform is shown at the core of the MedIntegra ring model. The diagram reflects its purpose: to serve as the common technological foundation for services, data, ML models, AI scenarios.
 
-## Main Clients and Users
+[![MedIntegra Business Context](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)
 
-The MedIntegra reference model includes several key user groups.
+[Open diagram in full size](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Buss.svg)
 
-**Patients** receive healthcare services, book appointments, attend remote consultations, use medical records, receive recommendations, and can order medical services, service packages, and laboratory tests.
+The diagram shows several connected areas. At the center is the Enterprise Data, ML and AI Platform. Around it is the MedIntegra Services ring:
 
-**Doctors** provide healthcare services, work with medical documents, conduct consultations, receive patient context, and use digital tools to support their work.
+- Medical Documentation Management — management of medical documentation, including storage, access control, clinical data processing
+- Medical Appointment Booking — appointment booking, schedule management, optimization of doctors’ and medical specialists’ utilization
+- Telemedicine — remote consultations between patients and healthcare professionals
+- Smart Device Health & Wellness — integration with smart devices for health monitoring, data collection, generation of personalized recommendations
+- Call Center & CRM — management of interactions with patients and clients, including communications, interaction history, marketing activity
+- Corporate Client Workspace — digital workspace for corporate clients, administrators, related roles
+- Partner Workspace — digital workspace for partners and service roles involved in MedIntegra operational processes
+- Medical Marketplace — platform for integration and collaboration with external healthcare providers and service partners
 
-**Healthcare partners** provide resources for healthcare service delivery: clinics, laboratories, diagnostic centers, specialists, schedules, prices, availability, and service offerings.
+The outer rings show participant zones: Patients, Partners, Corporate Clients, as well as related roles and AI assistants: Patient, Patient AI Assistant, Doctor, Doctor AI Assistant, Partner Manager, Partner AI Assistant, Corporate Client Manager, Corporate Client AI Assistant.
 
-**Corporate clients** purchase and pay for healthcare programs for their employees, manage limits, service conditions, reporting, and interaction with the healthcare service provider.
+This layout shows that the platform acts as an internal core through which MedIntegra services receive a common layer of data, profiles, documents, events, analytics, ML computations, AI context.
 
-**Internal company employees** work with clients, partners, marketing, sales, operational processes, data, analytics, AI services, and digital product development.
+The platform forms unified views of users and processes, creates predictions, recommendations, data processing results. It also acts as the central place where MedIntegra AI models and AI scenarios are created, trained, managed, executed. As a result, the MedIntegra services ring gains access to data, centralized corporate intelligence, models, recommendations, analytics, while the outer zones — patients, partners, corporate clients — interact with this intelligence through their workspaces, AI assistants.
 
-## Main Services
+## Important Note
 
-MedIntegra provides a set of interconnected medical and digital services.
-
-**Medical service booking** — selecting a doctor, clinic, appointment time, diagnostic service, or laboratory test.
-
-**Remote consultations** — organizing remote interaction between a patient and a doctor using medical context, documents, and examination results.
-
-**Medical record and documents** — storing, processing, structuring, and using medical data, documents, conclusions, and test results.
-
-**Remote patient monitoring** — monitoring patient condition, processing health indicators, identifying risks, generating alerts and recommendations.
-
-**Medical commerce** — catalog of medical services, laboratory tests, service packages, and programs; management of offers, prices, availability, and orders.
-
-**Corporate healthcare programs** — serving corporate clients, configuring employee healthcare programs, managing limits, SLA, reporting, and reconciliation.
-
-**Partner network** — connecting and supporting clinics, laboratories, doctors, and other healthcare service providers.
-
-**CRM and contact center** — handling requests, communications with patients and clients, sales, support, and operational assistance.
-
-## Digital Products
-
-The MedIntegra reference architecture uses a set of digital products and services.
-
-**Patient Application** — an application for patients that provides access to medical services, documents, recommendations, bookings, and consultations.
-
-**Appointment Booking** — a service for booking appointments, diagnostics, laboratory tests, and other medical services.
-
-**Remote Consultation** — a service for remote consultations between patients and doctors.
-
-**Remote Patient Monitoring** — a service for remote monitoring of patient condition.
-
-**Medical Record** — a service for working with medical records, documents, test results, and medical context.
-
-**Medical Commerce** — a service for publishing, searching, selecting, and ordering medical services, service packages, and laboratory tests.
-
-**Partner Workspace** — a workspace for healthcare partners, clinics, laboratories, and doctors.
-
-**Corporate Client Workspace** — a workspace for corporate clients managing healthcare programs for their employees.
-
-**CRM** — a customer communication, request management, sales, support, and operational service environment.
-
-## Why This Model Is Used
-
-The fictional company MedIntegra is used to demonstrate architecture in a clear business context rather than in an abstract way.
-
-This context makes it possible to show:
-
-- how a digital healthcare company is structured;
-- how business applications, data, analytics, ML, and AI are connected;
-- how Profile 360, RAG, MLOps, Data Governance, and AI agent environments are designed;
-- how user applications, platform services, runtime environments, and integrations are separated;
-- how architecture can be developed from business context to component decomposition.
-
-All models in this portfolio are reference and obfuscated models. They do not disclose confidential information, but they reflect a practical approach to designing complex enterprise Data, ML and AI platforms.
+All architecture models in this portfolio are reference models. They do not disclose confidential information, but they reflect a practical approach to designing complex enterprise Data, ML and AI platforms.
 
 ---
 
