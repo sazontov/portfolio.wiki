@@ -40,15 +40,11 @@ The Lakehouse approach is used as the foundation for tabular, historical and ana
 
 Data with this nature requires specialized storage and access technologies. For these scenarios the platform uses Redis, ClickHouse, OpenSearch, Neo4j and MinIO.
 
-**Redis** is an in-memory key-value data store designed to provide minimal read latency. It is used by services inside and outside the platform, platform components and AI agents as a cache for precomputed records, intermediate results and frequently requested data, providing fast access to them.
-
-**ClickHouse** is a column-oriented DBMS for real-time OLAP, used for event and time-series processing with fast aggregations and analytical reads.
-
-**OpenSearch** is a distributed search store for full-text, filtering and vector search. It is used by AI services, platform search components and RAG pipelines to store documents, vector representations and metadata, support geosearch, provide fast retrieval access to data with scalability and fault tolerance.
-
-**Neo4j** is a graph database used to analyze profiles of people and organizations, relationships between them, to organize a knowledge base.
-
-**MinIO** is S3-compatible object storage. It is used as a secure file store for medical and other documents, including their anonymized and masked versions. Documents stored as objects require tagging, encryption, access control and deletion support when consent is withdrawn.
+- **Redis** is an in-memory key-value data store designed to provide minimal read latency. It is used by services inside and outside the platform, platform components and AI agents as a cache for precomputed records, intermediate results and frequently requested data, providing fast access to them.
+- **ClickHouse** is a column-oriented DBMS for real-time OLAP, used for event and time-series processing with fast aggregations and analytical reads.
+- **OpenSearch** is a distributed search store for full-text, filtering and vector search. It is used by AI services, platform search components and RAG pipelines to store documents, vector representations and metadata, support geosearch, provide fast retrieval access to data with scalability and fault tolerance.
+- **Neo4j** is a graph database used to analyze profiles of people and organizations, relationships between them, to organize a knowledge base.
+- **MinIO** is S3-compatible object storage. It is used as a secure file store for medical and other documents, including their anonymized and masked versions. Documents stored as objects require tagging, encryption, access control and deletion support when consent is withdrawn.
 
 These technologies are used mainly in the **Data Marts Layer**.
 
@@ -160,8 +156,6 @@ The table below lists the main access properties by storage technology and level
 | MinIO / S3 | LDAP, JWT, mTLS | ACL | Buckets, objects | Objects | Objects |
 | Kafka | LDAP, JWT, mTLS | ACL | Topics, consumer groups | No | Topics, consumer groups |
 | PostgreSQL | LDAP, JWT, mTLS | RBAC | Databases, schemas, tables, rows | Columns | Rows through policies |
-
-TODO
 
 #### Metadata Management Technologies
 
