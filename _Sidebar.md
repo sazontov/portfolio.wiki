@@ -14,7 +14,7 @@
   - [C1 Platform Context Model](C1-Platform-Context-Model)
   - [C2 Platform Container Model](C2-Platform-Container-Model)
   - [C3 Overall Platform Component Model](C3-Overall-Platform-Component-Model)
-  - [C3 Metadata Layer](C3-Metadata-Layer)
+    - [C3 Metadata Layer](C3-Metadata-Layer)
 
 ## RU
 
@@ -22,4 +22,4 @@
   - [C1 Контекстная модель Платформы](C1-Контекстная-модель-Платформы)
   - [C2 Контейнерная модель Платформы](C2-Контейнерная-модель-Платформы)
   - [C3 Общая компонентная модель Платформы](C3-Общая-компонентная-модель-Платформы)
-  - [C3 Слой Метаданных](C3-Слой-Метаданных)
+    - [C3 Слой Метаданных](C3-Слой-Метаданных)
