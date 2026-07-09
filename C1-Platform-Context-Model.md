@@ -1,3 +1,4 @@
+<p align="right"><a href="C1-Контекстная-модель-Платформы">РУС</a></p>
 
 This page describes the C1 level of the reference architecture for the **Enterprise Data, ML and AI Platform** of the fictional healthcare service integrator **MedIntegra**.
 
