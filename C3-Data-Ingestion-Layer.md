@@ -1,7 +1,5 @@
 <p align="right"><a href="C3-Слой-загрузки-данных">РУС</a></p>
 
----
-
 This page describes the C3-level architecture of the Data Ingestion Layer within the Data and AI Platform for the fictional healthcare service integrator MedIntegra.
 
 The C3 diagram shows how the Data Ingestion Layer provides controlled data inflow from source systems into the platform's internal services and storage.
