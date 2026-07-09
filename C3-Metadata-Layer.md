@@ -160,5 +160,6 @@ Thus, the Metadata Layer creates a foundation for managing company data.
 | 43 | 43             | 6.3         | Data Scientist                     | 4.1         | L4–L7 Proxy / Gateway              | Retrieval of DataHub and Data Science AI Agent UIs, message exchange with the AI Agent, retrieval of metadata for datasets, features, lineage graphs, data quality status and access status                                        | VPN, WebSocket, DataHub GraphQL and REST APIs, HTTPS                      |
 | 44 | 44             | 6.4         | Data Steward                       | 4.1         | L4–L7 Proxy / Gateway              | Retrieval of DataHub and Data Governance AI Agent UIs, message exchange with the AI Agent, retrieval and update of metadata for datasets, databases, schemas, tables, columns, ownership, glossary, domains, tags and descriptions | VPN, WebSocket, DataHub GraphQL and REST APIs, HTTPS                      |
 
+---
 
-
+<p align="center"><a href="C3-Overall-Platform-Component-Model">← Back</a> &nbsp;|&nbsp; <a href="C3-Data-Ingestion-Layer">Next →</a></p>
