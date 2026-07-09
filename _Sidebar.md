@@ -29,7 +29,7 @@
     - [C3 Data & AI Lab](C3-Data-&-AI-Lab)
     - [C3 Orchestration Layer](C3-Orchestration-Layer)
     - [C3 Access Layer](C3-Access-Layer)
-    - [C3 Datamart example: Profile 360](C3-Datamart-example:-Profile-360)
+    - [C3 Datamart example Profile 360](C3-Datamart-example-Profile-360)
 
 ## RU
 
@@ -52,4 +52,4 @@
     - [C3 Data & AI Lab](C3-Data-&-AI-Lab)
     - [C3 Orchestration Layer](C3-Orchestration-Layer)
     - [C3 Access Layer](C3-Access-Layer)
-    - [C3 Datamart example: Profile 360](C3-Datamart-example:-Profile-360)
+    - [C3 Datamart example Profile 360](C3-Datamart-example-Profile-360)
