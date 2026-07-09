@@ -1,12 +1,6 @@
 
 [Welcome / Добро пожаловать](Home)
 ---
-## Language
-
-- [English](MedIntegra-Case-and-Data,-ML-and-AI-Platform)
-- [Русский](Кейс-MedIntegra-и-Платформа-данных,-ML-и-AI)
-
----
 
 ## EN
 
