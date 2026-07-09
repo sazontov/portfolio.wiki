@@ -1,4 +1,4 @@
-<p align="right"><a href="C3-Слой-загрузки-данных>РУС</a></p>
+<p align="right"><a href="C3-Слой-загрузки-данных">РУС</a></p>
 
 This page describes the C3-level architecture of the Data Ingestion Layer within the Data and AI Platform for the fictional healthcare service integrator MedIntegra.
 
