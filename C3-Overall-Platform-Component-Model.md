@@ -1,3 +1,5 @@
+<p align="right"><a href="C3-Общая-компонентная-модель-Платформы">РУС</a></p>
+
 The general component model presents the Enterprise Data, ML and AI Platform as a single technology landscape and a set of core capabilities for working with data, analytics and AI.
 
 The model captures the architecture layers represented by containers in the model and reflects the technologies and components included in those layers. It also shows integrations with providers and consumers of data and AI capabilities, previously considered at the C2 level.
