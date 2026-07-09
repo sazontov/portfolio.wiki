@@ -2,7 +2,7 @@
 [Welcome / Добро пожаловать](Home)
 ---
 
-## EN
+## ENG
 
 - [MedIntegra Case and Data, ML and AI Platform](MedIntegra-Case-and-Data,-ML-and-AI-Platform)
   - [C1 Platform Context Model](C1-Platform-Context-Model)
@@ -25,7 +25,7 @@
     - [C3 Access Layer](C3-Access-Layer)
     - [C3 Datamart example Profile 360](C3-Datamart-example-Profile-360)
 
-## RU
+## РУС
 
 - [Кейс MedIntegra и Платформа данных, ML и AI](Кейс-MedIntegra-и-Платформа-данных,-ML-и-AI)
   - [C1 Контекстная модель Платформы](C1-Контекстная-модель-Платформы)
