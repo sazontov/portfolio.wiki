@@ -1,3 +1,5 @@
+<p align="right"><a href="C2-Контейнерная-модель-Платформы">РУС</a></p>
+
 This page describes the C2 level of the architecture for the **Enterprise Data, ML and AI Platform** of the fictional healthcare service integrator **MedIntegra**.
 
 The C2 diagram shows the platform at the level of major container layers. Unlike the C1 diagram, where the platform is shown as a single system in its external environment, this page reveals the internal structure and pipeline: how data enters the platform, where it is captured, where it undergoes initial preparation, how it enters Data Vault, how data products are built from it, how they are delivered to consumers, and how they are used in ML/AI, RAG, AI assistants, AI agents and AI Agent Teams.
