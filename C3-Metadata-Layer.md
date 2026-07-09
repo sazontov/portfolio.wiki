@@ -1,3 +1,5 @@
+<p align="right"><a href="C3-Слой-Метаданных">РУС</a></p>
+
 This page describes the C3-level architecture of the Metadata Layer within the Enterprise Data, ML and AI Platform for MedIntegra, a fictional medical services integrator.
 
 The C3 diagram reveals the internal structure of the metadata layer: metadata sources, ingestion components, message broker, event processors, DataHub GMS, metadata stores, user interface, embedded MCP server.
