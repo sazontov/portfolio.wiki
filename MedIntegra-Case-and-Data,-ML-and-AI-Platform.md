@@ -1,4 +1,5 @@
 <p align="right"><a href="Кейс-MedIntegra-и-Платформа-данных,-ML-и-AI">РУС</a></p>
+
 ## Fictional Company for Reference Architecture
 
 In this portfolio, I use a fictional company called MedIntegra — a medical services integrator created to demonstrate a reference architecture for an Enterprise Data, ML and AI Platform.
