@@ -1,4 +1,4 @@
-<p align="right"><a href="C3-Слой-Метаданных">РУС</a></p>
+<p align="right"><a href="C3-Слой-приземления-данных">РУС</a></p>
 
 This page describes the C3-level architecture of the Data Landing Layer within the Enterprise Data, ML and AI Platform of MedIntegra, a fictional healthcare service integrator.
 
