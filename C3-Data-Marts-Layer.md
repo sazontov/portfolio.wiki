@@ -1,3 +1,5 @@
+<p align="right"><a href="C3-Слой-витрин-данных">РУС</a></p>
+
 The Data Marts Layer transforms core data into application-oriented data products optimized for specific consumption patterns: BI and scheduled analytics, operational queries, search and RAG, graph analysis, file delivery, ultra-low-latency profile reads, and streaming delivery of enriched events.
 
 [![C3 — Data Marts Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DM-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DM-C3.svg)
@@ -335,3 +337,7 @@ Components send structured logs to the centralized logging service and expose me
 ## Diagram Relationships
 
 > **Placeholder:** the separately prepared C3 diagram relationships table is placed here.
+
+---
+
+<p align="center"><a href="C3-Data-Core-Layer">← Back</a> &nbsp;|&nbsp; <a href="C3-File-Anonymization-Service">Next →</a></p>
