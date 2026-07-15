@@ -16,7 +16,7 @@
       - [C3 File Anonymization Service](C3-File-Anonymization-Service)
       - [C3 Search & RAG Builder](C3-Search-&-RAG-Builder)
     - [C3 Artificial Intelligence Layer](C3-Artificial-Intelligence-Layer)
-      - [C3 MCP Server]C3-MCP-Server)
+      - [C3 MCP Server](C3-MCP-Server)
       - [C3 Computational Services Runtime](C3-Computational-Services=-untime)
       - [C3 AI Agents & Assistans](C3-AI-Agents-&-Assistans)
     - [C3 Data Delivery Layer](C3-Data-Delivery-Layer)
