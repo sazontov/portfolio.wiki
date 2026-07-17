@@ -252,7 +252,7 @@ MCP Server combines enterprise MCP capabilities into a federated access point. A
 
 Capability Auth uses the Capability RBAC database to validate the mapping of the user and agent to a capability. Custom Tool Guard Middleware uses the Validations database to execute request and result validation chains. Agent Data Store provides memory, knowledge, skills, history, session state, and evolution data through specialized MCP servers.
 
-LLM output validation is performed in Computational Services Runtime and described in the article (C3 Computational Services Runtime)[C3-Computational-Services=-untime].
+LLM output validation is performed in Computational Services Runtime and described in the article [C3 Computational Services Runtime](C3-Computational-Services-Runtime).
 
 ## Diagram Objects
 
@@ -264,4 +264,4 @@ LLM output validation is performed in Computational Services Runtime and describ
 
 ---
 
-<p align="center"><a href="C3-Artificial-Intelligence-Layer">← Back</a> &nbsp;|&nbsp; <a href="C3-Computational-Services=-untime">Next →</a></p>
+<p align="center"><a href="C3-Artificial-Intelligence-Layer">← Back</a> &nbsp;|&nbsp; <a href="C3-Computational-Services-Runtime">Next →</a></p>
