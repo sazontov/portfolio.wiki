@@ -1,6 +1,6 @@
 <p align="right"><a href="C3-MCP-Сервер">РУС</a></p>
 
-MCP Server provides enterprise AI agents and AI automations with a single secure access point to platform capabilities. Through it, clients discover and invoke MCP tools (`tools`), resources (`resources`), and prompts (`prompts`) for working with data, metadata, memory, knowledge, skills, computations, and platform services.
+MCP Server provides enterprise AI agents and AI automations with a single secure access point to platform capabilities. Through it, clients discover and invoke MCP tools, resources, and prompts for working with data, metadata, memory, knowledge, skills, computations, and platform services.
 
 The component is implemented on FastMCP as a federated MCP Gateway. It maintains secure client connections, verifies user and agent access to the requested capability, validates the request and result, determines the target route, and proxies the call to a specialized MCP server.
 
