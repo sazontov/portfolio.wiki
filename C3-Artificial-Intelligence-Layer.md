@@ -306,4 +306,6 @@ The selected technologies match their responsibilities. MCP reduces coupling bet
 | 41 | 149                       | 15          | Partner Workspace                   | 3.12.1      | L4–L7 Proxy / Gateway          | Retrieval of partner profiles, ratings, demand metrics, scores, recommendations, AI assistent data                                                                                                                | REST API, S3 API, OpenSearch API, HTTPS, mTLS                                                                         |
 | 42 | 150                       | 16          | Call Center & CRM                   | 3.12.1      | L4–L7 Proxy / Gateway          | Retrieval of CRM profiles, interaction summaries,  scores, segments, recommendations, AI assistent data                                                                                                           | REST API, Kafka Protocol, OpenSearch API, ClickHouse HTTP API, HTTPS, mTLS                                            |
 
+---
+
 <p align="center"><a href="C3-Search-&-RAG-Builder">← Back</a> &nbsp;|&nbsp; <a href="C3-MCP-Server">Next →</a></p>
