@@ -1,4 +1,4 @@
-
+<p align="right"><a href="ИИ-продукты-MedIntegra">РУС</a></p>
 
 I continue my story of MedIntegra, started in [“MedIntegra Case and Data, ML and AI Platform”](MedIntegra-Case-and-Data,-ML-and-AI-Platform). The company defined a goal there: unite healthcare services, data, market participants on one digital platform. The next stage is to turn investment in data, models, platform services into business growth: increase successfully completed bookings and orders, use partner network capacity more fully, improve customer retention, reduce service cost, maintain consistent quality throughout the patient journey, move from episodic medical care to continuous health monitoring.
 
@@ -383,3 +383,7 @@ The principal outcome of the portfolio approach is a direct connection between A
 > **Placeholder: MedIntegra AI Enterprise hierarchy description table.**
 >
 > This section contains the prepared table covering the Company, teams, executive and professional AI employees, reporting relationships, purposes, technologies.
+
+---
+
+<p align="center"><a href="C3-AI-Agents-&-Assistans">← Back</a> &nbsp;|&nbsp; <a href="C3-Data-Delivery-Layer">Next →</a></p>
