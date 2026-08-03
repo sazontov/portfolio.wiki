@@ -25,6 +25,7 @@
     - [C3 Data & AI Lab](C3-Data-&-AI-Lab)
     - [C3 Orchestration Layer](C3-Orchestration-Layer)
     - [C3 Access Layer](C3-Access-Layer)
+    - [C3 Logging & Monitoring](C3-Logging-&-Monitoring)
     - [C3 Datamart example Profile 360](C3-Datamart-example-Profile-360)
 
 ## РУС
@@ -50,4 +51,5 @@
     - [C3 Лаборатория данных и ИИ](C3-Лаборатория-данных-и-ИИ)
     - [C3 Слой оркестрации](C3-Слой-оркестрации)
     - [C3 Слой доступа](C3-Слой-доступа)
+    - [C3 Логирование и мониторинг](C3-Логирование-и-мониторинг)
     - [C3 Витрина данных на примере Профиль 360](C3-Витрина-данных-на-примере-Профиль-360)
