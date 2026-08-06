@@ -310,4 +310,4 @@ The selected technologies match their responsibilities. MCP reduces coupling bet
 
 ---
 
-<p align="center"><a href="C3-Search-&-RAG-Builder">← Back</a> &nbsp;|&nbsp; <a href="C3-MCP-Server">Next →</a></p>
+<p align="center"><a href="C3-Datamart-example-Profile-360">← Back</a> &nbsp;|&nbsp; <a href="C3-MCP-Server">Next →</a></p>
