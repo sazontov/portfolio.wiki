@@ -15,6 +15,7 @@
     - [C3 Data Marts Layer](C3-Data-Marts-Layer)
       - [C3 File Anonymization Service](C3-File-Anonymization-Service)
       - [C3 Search & RAG Builder](C3-Search-&-RAG-Builder)
+      - [C3 Datamart example Profile 360](C3-Datamart-example-Profile-360)
     - [C3 Artificial Intelligence Layer](C3-Artificial-Intelligence-Layer)
       - [C3 MCP Server](C3-MCP-Server)
       - [C3 Computational Services Runtime](C3-Computational-Services-Runtime)
@@ -26,7 +27,6 @@
     - [C3 Orchestration Layer](C3-Orchestration-Layer)
     - [C3 Access Layer](C3-Access-Layer)
     - [C3 Logging & Monitoring](C3-Logging-&-Monitoring)
-    - [C3 Datamart example Profile 360](C3-Datamart-example-Profile-360)
 
 ## РУС
 
@@ -41,6 +41,7 @@
     - [C3 Слой витрин данных](C3-Слой-витрин-данных)
       - [C3 Сервис анонимизации файлов](C3-Сервис-анонимизации-файлов)
       - [C3 Сервис построения поиска и RAG](C3-Сервис-построения-поиска-и-RAG)
+      - [C3 Витрина данных на примере Профиль 360](C3-Витрина-данных-на-примере-Профиль-360)
     - [C3 Слой ИИ](C3-Слой-ИИ)
       - [C3 MCP-Сервер](C3-MCP-Сервер)
       - [C3 Рантайм вычислительных сервисов](C3-Рантайм-вычислительных-сервисов)
@@ -52,4 +53,4 @@
     - [C3 Слой оркестрации](C3-Слой-оркестрации)
     - [C3 Слой доступа](C3-Слой-доступа)
     - [C3 Логирование и мониторинг](C3-Логирование-и-мониторинг)
-    - [C3 Витрина данных на примере Профиль 360](C3-Витрина-данных-на-примере-Профиль-360)
+
