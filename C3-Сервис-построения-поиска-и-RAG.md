@@ -321,4 +321,4 @@ Profile Indexing Service, File Indexing Service и Index Cleanup Service пол�
 
 ---
 
-<p align="center"><a href="C3-Сервис-анонимизации-файлов">← Назад</a> &nbsp;|&nbsp; <a href="C3-Слой-ИИ">Далее →</a></p>
+<p align="center"><a href="C3-Сервис-анонимизации-файлов">← Назад</a> &nbsp;|&nbsp; <a href="C3-Витрина-данных-на-примере-Профиль-360">Далее →</a></p>
