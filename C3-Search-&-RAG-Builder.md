@@ -320,4 +320,4 @@ Components send structured logs to Logging and Monitoring Service through OpenSe
 
 ---
 
-<p align="center"><a href="C3-File-Anonymization-Service">← Back</a> &nbsp;|&nbsp; <a href="C3-Datamart-example-Profile-360">Next →</a></p>
+<p align="center"><a href="C3-File-Anonymization-Service">← Back</a> &nbsp;|&nbsp; <a href="C3-Data-Mart-Using-Profile-360-as-an-Example">Next →</a></p>
