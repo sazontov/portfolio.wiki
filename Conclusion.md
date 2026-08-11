@@ -91,6 +91,18 @@ The file contains the complete list of unique architecture relations with codes,
 
 [Download Architecture Relations (Excel)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Architecture_Relations.xlsx)
 
+## Architecture Pattern Catalog — Technology Selection
+
+These materials complement the platform reference architecture by documenting the principles used to define its layers, components, technology stack.
+
+The **Pattern Catalog** worksheet groups implemented architecture patterns by platform layer. Each entry identifies the addressed problem, the concrete architecture solution, common industry alternatives, conditions under which the pattern should not be applied. The catalog covers data processing, metadata, integration, data marts, Profile 360, AI products, orchestration, data delivery, logging, metrics collection, secrets management, identity, access security.
+
+The **Technology Selection** worksheet describes the purpose of each technology, available open-source alternatives, comparative selection rationale. Each rationale identifies concrete advantages, limitations, tradeoffs relative to the named alternatives instead of merely listing product capabilities.
+
+The workbook can be used to analyze architecture decisions, evaluate pattern applicability, compare technology alternatives, reuse the reference architecture in other projects.
+
+[Download the Architecture Pattern Catalog — Technology Selection Rationale](https://github.com/sazontov/portfolio/raw/refs/heads/main/Architecture_Patterns_and_Technology_EN.xlsx)
+
 ---
 
 <p align="center"><a href="C3-Logging-&-Monitoring">← Back</a> &nbsp;|&nbsp; <a href="Home">Home</a></p>
