@@ -186,7 +186,7 @@ AI receives linked profile data, returns calculated context to the cycle. Delive
 
 ## Implementing Profile 360 on the Platform
 
-[![C3 diagram of Profile 360 implementation](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DP-C3.svg](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DP-C3.svg)
+[![C3 diagram of Profile 360 implementation](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DP-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DP-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DP-C3.svg)
 
