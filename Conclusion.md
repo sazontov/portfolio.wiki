@@ -78,6 +78,19 @@ This architecture is a reference model. Its application in a specific organizati
 
 This end-to-end connection is the portfolio’s conclusion. The architecture presents a coherent corporate environment where data becomes a verifiable basis for decisions, ML and AI become governed production capabilities, platform evolution becomes a continuous engineering process tied to measurable value for people, businesses.
 
+
+### Architecture Objects
+
+The file contains the complete list of unique platform architecture objects with codes, names, descriptions, technologies. It supports component lookup, comparison of tabular data with diagrams, further processing of architecture data.
+
+[Download Architecture Objects (Excel)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Architecture_Objects.xlsx)
+
+### Architecture Relations
+
+The file contains the complete list of unique architecture relations with codes, sources, targets, descriptions, technologies. It supports interaction tracing between components, diagram validation, further processing of architecture data.
+
+[Download Architecture Relations (Excel)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Architecture_Relations.xlsx)
+
 ---
 
 <p align="center"><a href="C3-Logging-&-Monitoring">← Back</a> &nbsp;|&nbsp; <a href="Home">Home</a></p>
