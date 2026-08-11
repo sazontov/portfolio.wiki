@@ -15,7 +15,7 @@
     - [C3 Data Marts Layer](C3-Data-Marts-Layer)
       - [C3 File Anonymization Service](C3-File-Anonymization-Service)
       - [C3 Search & RAG Builder](C3-Search-&-RAG-Builder)
-      - [C3 Datamart example Profile 360](C3-Datamart-example-Profile-360)
+      - [C3 Data Mart Using Profile 360 as an Example](C3-Data-Mart-Using-Profile-360-as-an-Example)
     - [C3 Artificial Intelligence Layer](C3-Artificial-Intelligence-Layer)
       - [C3 MCP Server](C3-MCP-Server)
       - [C3 Computational Services Runtime](C3-Computational-Services-Runtime)
