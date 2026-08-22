@@ -58,4 +58,4 @@
 ---
 [License](Home)
 
-© 2026 Yuriy Sazontov. Licensed under CC BY-NC 4.0. Commercial use requires prior permission. Attribution to Yuriy Sazontov and a link to the original source are required: [https://github.com/sazontov/portfolio/wiki](https://github.com/sazontov/portfolio/wiki?utm_source=chatgpt.com)
+© 2026 Yuriy Sazontov. Licensed under CC BY-NC 4.0. Commercial use requires prior permission. Attribution to Yuriy Sazontov and a link to the original source are required: [https://github.com/sazontov/portfolio/wiki](https://github.com/sazontov/portfolio/wiki)
