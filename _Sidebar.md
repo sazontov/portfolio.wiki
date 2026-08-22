@@ -27,6 +27,7 @@
     - [C3 Orchestration Layer](C3-Orchestration-Layer)
     - [C3 Access Layer](C3-Access-Layer)
     - [C3 Logging & Monitoring](C3-Logging-&-Monitoring)
+- [Conclusion](Conclusion)
 
 ## РУС
 
