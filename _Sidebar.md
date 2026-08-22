@@ -1,5 +1,6 @@
 
 [Welcome / Добро пожаловать](Home)
+[License](Home)
 ---
 
 ## ENG
