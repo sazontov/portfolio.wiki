@@ -674,4 +674,4 @@ The architecture separates log collection from metric collection, preserving a s
 
 ---
 
-<p align="center"><a href="C3-Access-Layer">← Back</a> &nbsp;|&nbsp; <a href="">Next →</a></p>
+<p align="center"><a href="C3-Access-Layer">← Back</a> &nbsp;|&nbsp; <a href="Conclusion">Next →</a></p>
