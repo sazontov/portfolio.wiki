@@ -8,6 +8,8 @@ Search & RAG Builder contains three services and three corresponding pipelines:
 2. File Indexing Service — builds search documents and multimodal RAG from files.
 3. Index Cleanup Service — deletes indexed and derived data after consent withdrawal.
 
+## Architectural Diagram
+
 [![C3 — Search & RAG Builder](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/RAG-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/RAG-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/RAG-C3.svg)
