@@ -2,6 +2,8 @@
 
 This page describes the C1 level of the reference architecture for the **Enterprise Data, ML and AI Platform** of the fictional healthcare service integrator **MedIntegra**.
 
+## Architectural Diagram
+
 [![C1 — platform system context](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg)
 
 [Open the diagram in full size](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-C1.svg)
