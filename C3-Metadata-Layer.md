@@ -4,6 +4,8 @@ This page describes the C3-level architecture of the Metadata Layer within the E
 
 The C3 diagram reveals the internal structure of the metadata layer: metadata sources, ingestion components, message broker, event processors, DataHub GMS, metadata stores, user interface, embedded MCP server.
 
+## Architectural Diagram
+
 [![C3 — Metadata Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DataHub-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DataHub-C3.svg)
 
 [Open the diagram in full size](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DataHub-C3.svg)
