@@ -4,6 +4,8 @@ The AI Layer provides a secure production environment for enterprise AI agents, 
 
 The architecture separates agent management, process execution, access to platform capabilities, and model execution. This separation localizes changes in rapidly evolving AI frameworks and preserves stable interfaces for applications, data, and access control mechanisms.
 
+## Architectural Diagram
+
 [![C3 AI Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/AI-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/AI-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/AI-C3.svg)
