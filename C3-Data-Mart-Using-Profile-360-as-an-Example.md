@@ -36,7 +36,11 @@ The lifecycle model connects the stages of work with data, participant responsib
 
 The Profile 360 data lifecycle consists of seven stages. Data Delivery remains a separate stage for organizing delivery, while actual data transfer plus exchange belong to Data Use.
 
+<div align="center">
+
 [![Profile 360 data lifecycle](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LC.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LC.svg)
+
+</div>
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LC.svg)
 
