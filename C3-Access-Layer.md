@@ -6,6 +6,8 @@ In infrastructure external to the platform, `LDAP Service` based on OpenLDAP sto
 
 The Gateway publishes APIs of the [Data Delivery Layer](C3-Data-Delivery-Layer), interfaces of the [Analytical Tools Layer](C3-Analytical-Tools-Layer), environments of the [Data & AI Lab](C3-Data-&-AI-Lab), user interfaces of the [Artificial Intelligence Layer](C3-Artificial-Intelligence-Layer), facilities of the [Orchestration Layer](C3-Orchestration-Layer), metadata services. The Gateway controls admission to a route. The target component controls operations inside the resource: catalog, schema, table, row, column, index, document, bucket, object, topic, key, computational service or MCP capability.
 
+## Architectural Diagram
+
 [![C3 Access Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/AL-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/AL-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/AL-C3.svg)
