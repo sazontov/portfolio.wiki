@@ -6,6 +6,8 @@ The model captures the architecture layers represented by containers in the mode
 
 The diagram below shows the detailed component composition and baseline integrations.
 
+## Architectural Diagram
+
 [![C3 — General Component Model of the Platform](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-HV.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-HV.svg)
 
 [Open the diagram in full size](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Platform-HV.svg)
