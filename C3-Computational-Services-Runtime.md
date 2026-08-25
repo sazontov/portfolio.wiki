@@ -4,6 +4,8 @@ Computational Services Runtime provides a production environment for executing M
 
 The runtime connects computation consumers to a unified set of interfaces and separates an application request from its execution method. Interactive model calls pass through LLM Proxy, event-driven requests pass through Inference Topics, and production models and computational services are deployed from ML Factory using ClearML and Kubernetes.
 
+## Architectural Diagram
+
 [![C3 — Computational Services Runtime](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/CSR-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/CSR-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/CSR-C3.svg)
