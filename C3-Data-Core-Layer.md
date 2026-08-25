@@ -4,6 +4,8 @@ This page describes the C3-level architecture of the Data Core Layer within the 
 
 The Data Core Layer loads raw data from Landing Tables, builds a stable enterprise historical model in Raw Vault, and applies business rules in Business Vault. The core provides a common foundation for data marts, analytics, engineering work, machine learning, and AI-based solutions.
 
+## Architectural Diagram
+
 [![C3 — Data Core Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Core-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Core-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Core-C3.svg)
