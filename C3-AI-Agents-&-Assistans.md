@@ -32,8 +32,10 @@ The user works with the agent through [Web Dashboard](https://hermes-agent.nousr
 #### Hermes Agent Loop
 
 <div align="center">
- 
-![Hermes Agent Loop](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Agent-Loop.svg) 
+
+[![The agent loop](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Agent-Loop.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Agent-Loop.svg)
+
+[Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Agent-Loop.svg)
 
 </div>
 
