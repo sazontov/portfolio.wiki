@@ -4,6 +4,8 @@ This C3 model describes the production execution environment for AI agents and A
 
 The modules address different objectives. User Hermes Agent supports a specific user and performs their tasks. The embedded AI assistant provides assistance directly within the domain interface of a business application. AI Enterprise connects corporate goals, roles, tasks, budgets, and autonomous workers. AI Evolution Agent transforms accumulated experience into verifiable changes to memory, Knowledge Base, and skills.
 
+## Architectural Diagram
+
 [![C3 AI Agents & Assistans](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MAS-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MAS-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MAS-C3.svg)
