@@ -2,6 +2,8 @@
 
 The Data Marts Layer transforms core data into application-oriented data products optimized for specific consumption patterns: BI and scheduled analytics, operational queries, search and RAG, graph analysis, file delivery, ultra-low-latency profile reads, and streaming delivery of enriched events.
 
+## Architectural Diagram
+
 [![C3 — Data Marts Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DM-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DM-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DM-C3.svg)
