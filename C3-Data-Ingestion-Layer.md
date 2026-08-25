@@ -4,6 +4,8 @@ This page describes the C3-level architecture of the Data Ingestion Layer within
 
 The C3 diagram shows how the Data Ingestion Layer provides controlled data inflow from source systems into the platform's internal services and storage.
 
+## Architectural Diagram
+
 [![C3 — Data Ingestion Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Ingets-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Ingets-C3.svg)
 
 [Open the diagram in full size](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Ingets-C3.svg)
