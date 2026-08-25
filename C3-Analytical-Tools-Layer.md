@@ -4,6 +4,8 @@ The Analytical Tools Layer provides users with working interfaces to prepared pl
 
 The layer supports two operating modes. Production marts are available through governed interfaces of the [Data Delivery Layer](C3-Data-Delivery-Layer), while experimental data is accessed directly in isolated sandboxes of the [Data & AI Lab](C3-Data-&-AI-Lab). This separation preserves consistent access rules for production data while providing specialists with an environment for analysis, hypothesis testing, and development.
 
+## Architectural Diagram
+
 [![C3 Analytical Tools Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/ATL-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/ATL-C3.svg)
 
 [Open the diagram in full size](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/ATL-C3.svg)
