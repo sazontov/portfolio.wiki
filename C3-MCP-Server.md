@@ -4,6 +4,8 @@ MCP Server provides enterprise AI agents and AI automations with a single secure
 
 The component is implemented on FastMCP as a federated MCP Gateway. It maintains secure client connections, verifies user and agent access to the requested capability, validates the request and result, determines the target route, and proxies the call to a specialized MCP server.
 
+## Architectural Diagram
+
 [![C3 MCP Server](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MCP-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MCP-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MCP-C3.svg)
