@@ -33,7 +33,7 @@ The user works with the agent through [Web Dashboard](https://hermes-agent.nousr
 
 
 
-<p align="center">[![Hermes Agent Loop](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Agent-Loop.svg)]</p>
+![Hermes Agent Loop](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Agent-Loop.svg)
 
 The agent loop represents the recurring internal logic for executing one user turn:
 
