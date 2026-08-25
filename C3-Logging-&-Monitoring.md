@@ -6,7 +6,7 @@ The Logging and Monitoring Service is deployed outside the platform. OpenSearch 
 
 Inside the platform, the Logging Agent collects container and worker-node logs, while the Telemetry Collector centrally processes them then sends them to the external OpenSearch instance. External Prometheus retrieves metrics through the L4–L7 Proxy / Gateway: the gateway accepts a protected request, selects the published endpoint, returns the response from the application or exporter. These routes define the boundary of the platform-managed part of the solution.
 
-## Diagram
+## Architectural Diagram
 
 [![C3 Logging & Monitoring](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LOG-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LOG-C3.svg)
 
