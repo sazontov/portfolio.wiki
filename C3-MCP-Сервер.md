@@ -4,6 +4,8 @@ MCP Server предоставляет корпоративным ИИ-агент
 
 Компонент реализован на FastMCP как федеративный MCP Gateway. Он поддерживает защищённые клиентские соединения, проверяет доступ пользователя и агента к запрошенной возможности, выполняет проверки запроса и результата, определяет целевой маршрут и проксирует вызов в специализированный MCP-сервер.
 
+## Архитектурная диаграмма
+
 [![C3 MCP Сервер](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MCP-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MCP-C3.svg)
 
 [Открыть диаграмму в полном размере](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/MCP-C3.svg)
