@@ -4,6 +4,8 @@ This page describes the C3-level architecture of the Data Landing Layer within t
 
 The Data Landing Layer receives raw tabular data from the Data Ingestion Layer, stores it while preserving the source semantics and the technical delivery context, and provides the data for loading into Raw Vault and for controlled extraction into the Data & AI Lab.
 
+## Architectural Diagram
+
 [![C3 — Data Landing Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Landing-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Landing-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Landing-C3.svg)
