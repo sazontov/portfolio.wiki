@@ -6,6 +6,8 @@ Orchestration code, dbt models, dlt pipelines, Python components are developed i
 
 Dagster OSS is the central component of the layer. Git Sync Sidecar synchronizes the assigned repository revision, Orchestration Shared Volume stores its working copy, Orchestrator reads Definitions, assets, jobs, schedules, sensors, dbt models, Python pipeline code from the Code Location. Specialized platform components perform the computations; Dagster combines them into one operational process with controlled inputs, dependencies, states, results.
 
+## Architectural Diagram
+
 [![C3 Orchestration Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DAG-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DAG-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DAG-C3.svg)
