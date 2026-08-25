@@ -4,6 +4,8 @@ This page describes the C3 level of the Data Delivery Layer—the service bounda
 
 A single access point establishes common publication, security, load-limiting, audit, and observability rules. At the same time, each interface matches the nature of its data: SQL requests are transmitted through Trino and ClickHouse protocols, search through the OpenSearch REST API, graph queries through Bolt, objects through the S3 API, streaming events through Kafka, and in-memory data operations through Webdis and Redis.
 
+## Architectural Diagram
+
 [![C3 Data Delivery Layer](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DDL-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DDL-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/DDL-C3.svg)
