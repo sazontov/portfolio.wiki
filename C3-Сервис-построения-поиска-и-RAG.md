@@ -8,6 +8,8 @@ Search & RAG Builder формирует поисковые документы, �
 2. File Indexing Service — построение поисковых документов и мультимодального RAG по файлам.
 3. Index Cleanup Service — удаление проиндексированных и производных данных после отзыва согласия.
 
+## Архитектурная диаграмма
+
 [![C3 Сервис построения поиска и RAG](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/RAG-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/RAG-C3.svg)
 
 [Открыть диаграмму в полном размере](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/RAG-C3.svg)
