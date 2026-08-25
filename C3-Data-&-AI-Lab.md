@@ -32,6 +32,8 @@ Specialized AI agents access base models directly through the [C3 Computational 
 
 PostgreSQL Sandbox receives a project copy of Agent Data Store data. It supports the development of n8n integrations, assistant memory, session behavior, Base Skills, Shared Skills. This design preserves the separation established in [C3 AI Agents & Assistans](C3-AI-Agents-&-Assistans): an agent is executable code, while memory, knowledge, skills are governed data. Centralized management of this data improves observability, strengthens access control, establishes a foundation for the AI Evolution Agent to analyze accumulated experience.
 
+## Architectural Diagram
+
 [![C3 - Data & AI Lab](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LAB-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LAB-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/LAB-C3.svg)
