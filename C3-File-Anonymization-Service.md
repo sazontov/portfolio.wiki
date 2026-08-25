@@ -4,6 +4,8 @@ The File Anonymization Service processes personal and medical data in documents,
 
 Processing is based on an Event-Driven Architecture. Components consume events from the `Bus`, execute one process stage, write the result to the `Secure File Store`, and publish an event for the next handler. Processing state is recorded in S3 object tags.
 
+## Architectural Diagram
+
 [![C3 File Anonymization Service](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Anon-C3.svg)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Anon-C3.svg)
 
 [Open the full-size diagram](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Anon-C3.svg)
