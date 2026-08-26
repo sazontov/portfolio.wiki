@@ -16,6 +16,10 @@ My professional focus is the design of complex enterprise platforms at the inter
 
 - [CV in English](Yuriy-Sazontov)
 - [English portfolio](MedIntegra-Case-and-Data,-ML-and-AI-Platform)
+- **Phone:** [+7 (968) 951-87-61](tel:+79689518761)
+- **E-mail:** [yurisazont@gmail.com](mailto:yurisazont@gmail.com)
+- **Telegram:** [@sazontov](https://t.me/sazontov)
+- **LinkedIn:** [linkedin.com/in/sazontov](https://www.linkedin.com/in/sazontov/)
 
 ---
 
@@ -35,6 +39,9 @@ My professional focus is the design of complex enterprise platforms at the inter
 
 - [Резюме на русском](Юрий-Сазонтов)
 - [Русская версия портфолио](Кейс-MedIntegra-и-Платформа-данных,-ML-и-AI)
-
+- **Телефон:** [+7 (968) 951-87-61](tel:+79689518761)
+- **E-mail:** [sazontovuu@mail.ru](mailto:sazontovuu@mail.ru)
+- **Telegram:** [@sazontov](https://t.me/sazontov)
+- **LinkedIn:** [linkedin.com/in/sazontov](https://www.linkedin.com/in/sazontov/)
 
 
