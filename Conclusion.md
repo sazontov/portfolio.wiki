@@ -105,4 +105,4 @@ The workbook can be used to analyze architecture decisions, evaluate pattern app
 
 ---
 
-<p align="center"><a href="C3-Logging-&-Monitoring">← Back</a> &nbsp;|&nbsp; <a href="Home">Home</a></p>
+<p align="center"><a href="C3-Logging-&-Monitoring">← Back</a> &nbsp;|&nbsp; <a href="Conclusion">Next →</a></p>
