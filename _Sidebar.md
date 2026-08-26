@@ -28,6 +28,7 @@
     - [C3 Access Layer](C3-Access-Layer)
     - [C3 Logging & Monitoring](C3-Logging-&-Monitoring)
 - [Conclusion](Conclusion)
+- [My Resume](Yuriy-Sazontov)
 
 ## РУС
 
@@ -55,6 +56,8 @@
     - [C3 Слой доступа](C3-Слой-доступа)
     - [C3 Логирование и мониторинг](C3-Логирование-и-мониторинг)
 - [Заключение](Заключение)
+- [Моё резюме](Юрий-Сазонтов)
+
 
 ---
 [License](License)
