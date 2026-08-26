@@ -371,3 +371,7 @@ Managed data mart development, support, ETL for Client Analytics, Sales Campaign
 **Core Technologies:** Kubernetes, Kafka, Debezium, MinIO/S3, Iceberg, Trino, ClickHouse, PostgreSQL, Redis, OpenSearch, Neo4j, Dagster, dbt, dlt, DataHub, Ranger, ClearML, AutoGluon, FastMCP, n8n, Supabase, LiteLLM, Hermes, Paperclip, Envoy, Keycloak, Vault, Python, SQL.
 
 **Languages:** Russian — Native; English — B2, Upper Intermediate.
+
+---
+
+<p align="center"><a href="Conclusion">← Back</a> &nbsp;|&nbsp; <a href="Home">Home</a></p>
