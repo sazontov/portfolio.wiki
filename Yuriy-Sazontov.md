@@ -7,7 +7,9 @@
   <strong>E-mail:</strong> <a href="mailto:yurisazont@gmail.com">yurisazont@gmail.com</a><br>
   <strong>Telegram:</strong> <a href="https://t.me/sazontov">@sazontov</a><br>
   <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sazontov/">linkedin.com/in/sazontov</a><br>
-  <strong>Download:</strong> <a href="https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Yuriy-Sazontov-EN.pdf">resume</a> | <a href="#">portfolio</a>
+  <strong>Download:</strong> <a href="https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Yuriy-Sazontov-EN.pdf">resume</a> | 
+  <a href="https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Portfolio-EN.pdf">full portfolio</a> |
+  <a href="https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Sazontov-Pres-EN-B.pdf">portfolio presentation</a>
 </td>
 <td valign="top"><a href="https://github.com/sazontov/portfolio/wiki/Юрий-Сазонтов"><strong>RU</strong></a></td>
 </tr>
