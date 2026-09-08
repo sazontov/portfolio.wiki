@@ -44,5 +44,6 @@ My professional focus is the design of complex enterprise platforms at the inter
 - **E-mail:** [sazontovuu@mail.ru](mailto:sazontovuu@mail.ru)
 - **Telegram:** [@sazontov](https://t.me/sazontov)
 - **LinkedIn:** [linkedin.com/in/sazontov](https://www.linkedin.com/in/sazontov/)
+- [Скачать презентацию на русском (PDF)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Sazontov-Pres-RU-B.pdf)
 
 
