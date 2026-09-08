@@ -20,6 +20,7 @@ My professional focus is the design of complex enterprise platforms at the inter
 - **E-mail:** [yurisazont@gmail.com](mailto:yurisazont@gmail.com)
 - **Telegram:** [@sazontov](https://t.me/sazontov)
 - **LinkedIn:** [linkedin.com/in/sazontov](https://www.linkedin.com/in/sazontov/)
+- [Download english presentation (PDF)](https://raw.githubusercontent.com/sazontov/portfolio/refs/heads/main/Sazontov-Pres-EN-B.pdf)
 
 ---
 
