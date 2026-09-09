@@ -801,7 +801,7 @@ The use cases describe complete goals of engineering roles. Each scenario step i
 9. **AI Factory:** detects validation-chain execution time above the permitted threshold, then blocks promotion of the candidate version.
 10. **GitLab CI/CD:** receives a failed production control-check result, then restores the previous approved LLM Proxy, validator or policy version.
 
-**Postconditions:** Computational Services Runtime uses the approved Guardrails and validation-policy version; GitLab links validator code, Validations configuration, control-set version, test and regression-comparison results, Code Reviewer decision, LLM Proxy version, production control-check result.
+**Postconditions:** Computational Services Runtime uses the approved Guardrails and validation-policy version; GitLab links validator code, Validations configuration, control-set version, test and regression-comparison results, Code Reviewer decision, LLM Proxy version, production control-check result. The Guardrails execution architecture is described in [C3 Computational Services Runtime](C3-Computational-Services-Runtime).
 
 ## Development and deployment security
 
