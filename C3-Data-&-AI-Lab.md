@@ -349,61 +349,61 @@ The use cases describe complete goals of engineering roles. Each scenario step i
 
 **Trigger:** the AI Engineer receives a task to create a new agent or change the behavior of an existing agent for a specific user or engineering role.
 
-**Preconditions:** the task defines the agent’s purpose, user or owner, authorized models, data, MCP capabilities; AI Factory provides a test Hermes profile; PostgreSQL Sandbox contains a project copy of the required Agent Data Store data; a versioned control set of test tasks, quality criteria, acceptable regression thresholds are defined for the behavior under change; for an existing agent, the active-version results are recorded as the comparison baseline.
+**Preconditions:** the task defines the agent’s purpose, user or owner, authorized models, data, MCP capabilities; AI Factory provides a test Hermes profile; PostgreSQL Sandbox contains a project copy of the required Agent Data Store data; a versioned control set of test tasks, quality criteria and acceptable regression thresholds are defined for the behavior under change; for an existing agent, the active-version results are recorded as the comparison baseline.
 
 **Main success scenario:**
 
-1. **AI Engineer:** defines the agent’s goals, responsibility boundaries, system instructions, completion criteria, user-interaction rules.
-2. **GitLab:** creates a working branch for code, configuration, prompts, test scenarios.
-3. **AI Engineer:** selects an independent implementation or delegates development to AI Engineering AI Agent.
-4. **AI Engineering AI Agent:** returns an implementation plan to the AI Engineer.
-5. **AI Engineer:** approves the implementation plan.
-6. **AI Engineering AI Agent:** sends a base-inference request to Computational Services Runtime.
-7. **Computational Services Runtime:** returns the model result to AI Engineering AI Agent.
-8. **AI Engineering AI Agent:** requests library specifications from LAB Context7 MCP Server.
-9. **LAB Context7 MCP Server:** returns current specifications to AI Engineering AI Agent.
-10. **AI Engineering AI Agent:** requests project tools and data through Data & AI Lab MCP Server.
-11. **Data & AI Lab MCP Server:** returns authorized GitLab, AI Factory, PostgreSQL Sandbox operations to AI Engineering AI Agent.
-12. **AI Engineering AI Agent:** creates the Hermes configuration, prompts, model profiles, tests, extension code.
-13. **GitLab:** stores a commit containing the agent implementation.
-14. **AI Factory:** starts a test Hermes instance.
-15. **AI Engineer:** runs a versioned control set of conversational, goal-oriented, multi-step test tasks for Hermes, including task-completion, MCP-tool, constraint, error scenarios.
-16. **Hermes:** sends a base-model request to Computational Services Runtime.
-17. **Computational Services Runtime:** returns the inference result to Hermes.
-18. **Hermes:** sends a tool call or data request to the central MCP Server.
-19. **Capability Auth:** verifies the user-agent mapping for the requested MCP capability.
-20. **Tool Guard Middleware:** performs pre-validation, then forwards the authorized request to Data & AI Lab MCP Server.
-21. **Data & AI Lab MCP Server:** reads authorized memory, session, Knowledge Base or skill data from PostgreSQL Sandbox.
-22. **PostgreSQL Sandbox:** returns the requested project-copy data to Data & AI Lab MCP Server.
-23. **Data & AI Lab MCP Server:** returns the result to Tool Guard Middleware.
-24. **Tool Guard Middleware:** performs post-validation, then returns the validated result to the central MCP Server.
-25. **Central MCP Server:** returns the authorized MCP-call result to Hermes.
-26. **Hermes:** returns the test agent-cycle result to AI Factory.
-27. **AI Factory:** evaluates results against the control set, then returns agent-cycle traces, model and tool calls, guard checks, test results, comparison of the candidate version with the active version to the AI Engineer; for RAG scenarios, it additionally verifies that the response is supported by the retrieved context and sources.
-28. **AI Engineer:** analyzes the evaluation results, then corrects identified defects in a new revision.
-29. **GitLab:** stores the corrected revision.
-30. **AI Engineer:** creates a merge request after the acceptance criteria and mandatory evaluation thresholds have been met and no unacceptable regression relative to the active version has been detected.
-31. **GitLab:** assigns a Code Reviewer to the merge request.
-32. **Code Reviewer:** reviews the code, prompts, MCP capabilities, test evidence, evaluation results, resource profile, then returns approval or changes requested.
-33. **AI Engineer:** starts GitLab CI/CD after receiving approval.
-34. **GitLab CI/CD:** builds and publishes the approved agent artifact.
-35. **Enterprise AI Agents Runtime:** creates or updates the isolated agent workload.
-36. **Hermes:** performs a control dialogue and authorized MCP call in the production workload.
-37. **Enterprise AI Agents Runtime:** returns Pod status, agent version, control-check results to the AI Engineer.
+1. AI Engineer: defines the agent’s goals, responsibility boundaries, system instructions, completion criteria, user-interaction rules.
+2. GitLab: creates a working branch for code, configuration, prompts, test scenarios.
+3. AI Engineer: selects an independent implementation or delegates development to AI Engineering AI Agent.
+4. AI Engineering AI Agent: returns an implementation plan to the AI Engineer.
+5. AI Engineer: approves the implementation plan.
+6. AI Engineering AI Agent: sends a base-inference request to Computational Services Runtime.
+7. Computational Services Runtime: returns the model result to AI Engineering AI Agent.
+8. AI Engineering AI Agent: requests library specifications from LAB Context7 MCP Server.
+9. LAB Context7 MCP Server: returns current specifications to AI Engineering AI Agent.
+10. AI Engineering AI Agent: requests project tools and data through Data & AI Lab MCP Server.
+11. Data & AI Lab MCP Server: returns authorized GitLab, AI Factory, PostgreSQL Sandbox operations to AI Engineering AI Agent.
+12. AI Engineering AI Agent: creates the Hermes configuration, prompts, model profiles, tests, extension code.
+13. GitLab: stores a commit containing the agent implementation.
+14. AI Factory: starts a test Hermes instance.
+15. AI Engineer: runs a versioned control set of conversational, goal-oriented and multi-step test tasks for Hermes, including task-completion, MCP-tool, constraint and error scenarios.
+16. Hermes: sends a base-model request to Computational Services Runtime.
+17. Computational Services Runtime: returns the inference result to Hermes.
+18. Hermes: sends a tool call or data request to the central MCP Server.
+19. Capability Auth: verifies the user-agent mapping for the requested MCP capability.
+20. Tool Guard Middleware: performs pre-validation, then forwards the authorized request to Data & AI Lab MCP Server.
+21. Data & AI Lab MCP Server: reads authorized memory, session, Knowledge Base or skill data from PostgreSQL Sandbox.
+22. PostgreSQL Sandbox: returns the requested project-copy data to Data & AI Lab MCP Server.
+23. Data & AI Lab MCP Server: returns the result to Tool Guard Middleware.
+24. Tool Guard Middleware: performs post-validation, then returns the validated result to the central MCP Server.
+25. Central MCP Server: returns the authorized MCP-call result to Hermes.
+26. Hermes: returns the test agent-cycle result to AI Factory.
+27. AI Factory: evaluates results against the control set, then returns agent-cycle traces, model and tool calls, guard checks, test results and comparison of the candidate version with the active version to the AI Engineer; for RAG scenarios, it additionally verifies that the response is supported by the retrieved context and sources.
+28. AI Engineer: analyzes the evaluation results, then corrects identified defects in a new revision.
+29. GitLab: stores the corrected revision.
+30. AI Engineer: creates a merge request after the acceptance criteria and mandatory evaluation thresholds have been met and no unacceptable regression relative to the active version has been detected.
+31. GitLab: assigns a Code Reviewer to the merge request.
+32. Code Reviewer: reviews the code, prompts, MCP capabilities, test evidence, evaluation results, resource profile, then returns `approval` or `changes requested`.
+33. AI Engineer: starts GitLab CI/CD after receiving `approval`.
+34. GitLab CI/CD: builds and publishes the approved agent artifact.
+35. Enterprise AI Agents Runtime: creates or updates the isolated agent workload.
+36. Hermes: performs a control dialogue and authorized MCP call in the production workload.
+37. Enterprise AI Agents Runtime: returns Pod status, agent version, control-check results to the AI Engineer.
 
 **Alternative scenarios:**
 
-1. **Hermes:** returns an incomplete cycle after exceeding the defined limits.
-2. **AI Factory:** marks the test as failed, then returns the incomplete-cycle trace to the AI Engineer.
-3. **Tool Guard Middleware:** blocks a test call when pre-validation fails.
-4. **AI Engineer:** corrects the capability mapping or agent behavior after the call is blocked.
-5. **Tool Guard Middleware:** rejects a result when post-validation fails.
-6. **AI Factory:** marks the rejected-result test as failed.
-7. **AI Factory:** detects a failed mandatory evaluation threshold or unacceptable regression relative to the active version, blocks promotion of the candidate version, then returns comparison results to the AI Engineer.
-8. **Enterprise AI Agents Runtime:** returns a readiness error for the new workload to GitLab CI/CD.
-9. **GitLab CI/CD:** restores the previous approved agent version.
+1. Hermes: returns an incomplete cycle after exceeding the defined limits.
+2. AI Factory: marks the test as failed, then returns the incomplete-cycle trace to the AI Engineer.
+3. Tool Guard Middleware: blocks a test call when pre-validation fails.
+4. AI Engineer: corrects the capability mapping or agent behavior after the call is blocked.
+5. Tool Guard Middleware: rejects a result when post-validation fails.
+6. AI Factory: marks the rejected-result test as failed.
+7. AI Factory: detects a failed mandatory evaluation threshold or unacceptable regression relative to the active version, blocks promotion of the candidate version, then returns comparison results to the AI Engineer.
+8. Enterprise AI Agents Runtime: returns a readiness error for the new workload to GitLab CI/CD.
+9. GitLab CI/CD: restores the previous approved agent version.
 
-**Postconditions:** Enterprise AI Agents Runtime runs the approved agent version; GitLab links the code, configuration, prompts, model profile, MCP capabilities, tests, control-set version, evaluation results, comparison baseline, runtime version. Production-operation principles are described in C3 AI Agents & Assistans.
+**Postconditions:** Enterprise AI Agents Runtime runs the approved agent version; GitLab links the code, configuration, prompts, model profile, MCP capabilities, tests, control-set version, evaluation results, comparison baseline, runtime version. Production-operation principles are described in [C3 AI Agents & Assistans](C3-AI-Agents-&-Assistans).
 
 ### UC-07. Developing, testing, deploying an embedded AI assistant
 
