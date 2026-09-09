@@ -15,7 +15,7 @@ The core components establish a clear separation of responsibilities within the 
 - **Development Topics** provide Kafka topics for developing, verifying event-driven solutions;
 - **DE Runtime** executes mutable data-pipeline code against project data, then returns test-run results;
 - **ML Factory** manages experiments, data versions, training, metrics, model artifacts using ClearML, AutoGluon, ML/DL/LLM frameworks;
-- **AI Factory** provides development and test environments for Hermes, Paperclip, n8n, FastMCP, related AI artifacts;
+- **AI Factory** provides development, testing, evaluation environments for Hermes, Paperclip, n8n, FastMCP, related AI artifacts; performs acceptance of AI agents and embedded AI assistants using versioned control sets and quality criteria, compares the candidate version with the active version, performs regression checks before deployment;
 - **GitLab** stores source code, configurations, workflow definitions, CI/CD infrastructure, maintains change history, supports code review, publishes OCI images;
 - **Data & AI Lab MCP Server** provides engineering AI agents with governed lab tools, resources, prompts.
 
@@ -349,60 +349,61 @@ The use cases describe complete goals of engineering roles. Each scenario step i
 
 **Trigger:** the AI Engineer receives a task to create a new agent or change the behavior of an existing agent for a specific user or engineering role.
 
-**Preconditions:** the task defines the agent’s purpose, user or owner, authorized models, data, MCP capabilities; AI Factory provides a test Hermes profile; PostgreSQL Sandbox contains a project copy of the required Agent Data Store data.
+**Preconditions:** the task defines the agent’s purpose, user or owner, authorized models, data, MCP capabilities; AI Factory provides a test Hermes profile; PostgreSQL Sandbox contains a project copy of the required Agent Data Store data; a versioned control set of test tasks, quality criteria, acceptable regression thresholds are defined for the behavior under change; for an existing agent, the active-version results are recorded as the comparison baseline.
 
 **Main success scenario:**
 
-1. AI Engineer: defines the agent’s goals, responsibility boundaries, system instructions, completion criteria, user-interaction rules.
-2. GitLab: creates a working branch for code, configuration, prompts, test scenarios.
-3. AI Engineer: selects an independent implementation or delegates development to AI Engineering AI Agent.
-4. AI Engineering AI Agent: returns an implementation plan to the AI Engineer.
-5. AI Engineer: approves the implementation plan.
-6. AI Engineering AI Agent: sends a base-inference request to Computational Services Runtime.
-7. Computational Services Runtime: returns the model result to AI Engineering AI Agent.
-8. AI Engineering AI Agent: requests library specifications from LAB Context7 MCP Server.
-9. LAB Context7 MCP Server: returns current specifications to AI Engineering AI Agent.
-10. AI Engineering AI Agent: requests project tools and data through Data & AI Lab MCP Server.
-11. Data & AI Lab MCP Server: returns authorized GitLab, AI Factory, PostgreSQL Sandbox operations to AI Engineering AI Agent.
-12. AI Engineering AI Agent: creates the Hermes configuration, prompts, model profiles, tests, extension code.
-13. GitLab: stores a commit containing the agent implementation.
-14. AI Factory: starts a test Hermes instance.
-15. AI Engineer: submits conversational, goal-oriented, multi-step test tasks to Hermes.
-16. Hermes: sends a base-model request to Computational Services Runtime.
-17. Computational Services Runtime: returns the inference result to Hermes.
-18. Hermes: sends a tool call or data request to the central MCP Server.
-19. Capability Auth: verifies the user-agent mapping for the requested MCP capability.
-20. Tool Guard Middleware: performs pre-validation, then forwards the authorized request to Data & AI Lab MCP Server.
-21. Data & AI Lab MCP Server: reads authorized memory, session, Knowledge Base or skill data from PostgreSQL Sandbox.
-22. PostgreSQL Sandbox: returns the requested project-copy data to Data & AI Lab MCP Server.
-23. Data & AI Lab MCP Server: returns the result to Tool Guard Middleware.
-24. Tool Guard Middleware: performs post-validation, then returns the validated result to the central MCP Server.
-25. Central MCP Server: returns the authorized MCP-call result to Hermes.
-26. Hermes: returns the test agent-cycle result to AI Factory.
-27. AI Factory: returns the cycle trace, model and tool calls, guard checks, test results to the AI Engineer.
-28. AI Engineer: corrects identified defects in a new revision.
-29. GitLab: stores the corrected revision.
-30. AI Engineer: creates a merge request after the acceptance criteria have been met.
-31. GitLab: assigns a Code Reviewer to the merge request.
-32. Code Reviewer: reviews the code, prompts, MCP capabilities, test evidence, resource profile, then returns `approval` or `changes requested`.
-33. AI Engineer: starts GitLab CI/CD after receiving `approval`.
-34. GitLab CI/CD: builds and publishes the approved agent artifact.
-35. Enterprise AI Agents Runtime: creates or updates the isolated agent workload.
-36. Hermes: performs a control dialogue and authorized MCP call in the production workload.
-37. Enterprise AI Agents Runtime: returns Pod status, agent version, control-check results to the AI Engineer.
+1. **AI Engineer:** defines the agent’s goals, responsibility boundaries, system instructions, completion criteria, user-interaction rules.
+2. **GitLab:** creates a working branch for code, configuration, prompts, test scenarios.
+3. **AI Engineer:** selects an independent implementation or delegates development to AI Engineering AI Agent.
+4. **AI Engineering AI Agent:** returns an implementation plan to the AI Engineer.
+5. **AI Engineer:** approves the implementation plan.
+6. **AI Engineering AI Agent:** sends a base-inference request to Computational Services Runtime.
+7. **Computational Services Runtime:** returns the model result to AI Engineering AI Agent.
+8. **AI Engineering AI Agent:** requests library specifications from LAB Context7 MCP Server.
+9. **LAB Context7 MCP Server:** returns current specifications to AI Engineering AI Agent.
+10. **AI Engineering AI Agent:** requests project tools and data through Data & AI Lab MCP Server.
+11. **Data & AI Lab MCP Server:** returns authorized GitLab, AI Factory, PostgreSQL Sandbox operations to AI Engineering AI Agent.
+12. **AI Engineering AI Agent:** creates the Hermes configuration, prompts, model profiles, tests, extension code.
+13. **GitLab:** stores a commit containing the agent implementation.
+14. **AI Factory:** starts a test Hermes instance.
+15. **AI Engineer:** runs a versioned control set of conversational, goal-oriented, multi-step test tasks for Hermes, including task-completion, MCP-tool, constraint, error scenarios.
+16. **Hermes:** sends a base-model request to Computational Services Runtime.
+17. **Computational Services Runtime:** returns the inference result to Hermes.
+18. **Hermes:** sends a tool call or data request to the central MCP Server.
+19. **Capability Auth:** verifies the user-agent mapping for the requested MCP capability.
+20. **Tool Guard Middleware:** performs pre-validation, then forwards the authorized request to Data & AI Lab MCP Server.
+21. **Data & AI Lab MCP Server:** reads authorized memory, session, Knowledge Base or skill data from PostgreSQL Sandbox.
+22. **PostgreSQL Sandbox:** returns the requested project-copy data to Data & AI Lab MCP Server.
+23. **Data & AI Lab MCP Server:** returns the result to Tool Guard Middleware.
+24. **Tool Guard Middleware:** performs post-validation, then returns the validated result to the central MCP Server.
+25. **Central MCP Server:** returns the authorized MCP-call result to Hermes.
+26. **Hermes:** returns the test agent-cycle result to AI Factory.
+27. **AI Factory:** evaluates results against the control set, then returns agent-cycle traces, model and tool calls, guard checks, test results, comparison of the candidate version with the active version to the AI Engineer; for RAG scenarios, it additionally verifies that the response is supported by the retrieved context and sources.
+28. **AI Engineer:** analyzes the evaluation results, then corrects identified defects in a new revision.
+29. **GitLab:** stores the corrected revision.
+30. **AI Engineer:** creates a merge request after the acceptance criteria and mandatory evaluation thresholds have been met and no unacceptable regression relative to the active version has been detected.
+31. **GitLab:** assigns a Code Reviewer to the merge request.
+32. **Code Reviewer:** reviews the code, prompts, MCP capabilities, test evidence, evaluation results, resource profile, then returns approval or changes requested.
+33. **AI Engineer:** starts GitLab CI/CD after receiving approval.
+34. **GitLab CI/CD:** builds and publishes the approved agent artifact.
+35. **Enterprise AI Agents Runtime:** creates or updates the isolated agent workload.
+36. **Hermes:** performs a control dialogue and authorized MCP call in the production workload.
+37. **Enterprise AI Agents Runtime:** returns Pod status, agent version, control-check results to the AI Engineer.
 
 **Alternative scenarios:**
 
-1. Hermes: returns an incomplete cycle after exceeding the defined limits.
-2. AI Factory: marks the test as failed, then returns the incomplete-cycle trace to the AI Engineer.
-3. Tool Guard Middleware: blocks a test call when pre-validation fails.
-4. AI Engineer: corrects the capability mapping or agent behavior after the call is blocked.
-5. Tool Guard Middleware: rejects a result when post-validation fails.
-6. AI Factory: marks the rejected-result test as failed.
-7. Enterprise AI Agents Runtime: returns a readiness error for the new workload to GitLab CI/CD.
-8. GitLab CI/CD: restores the previous approved agent version.
+1. **Hermes:** returns an incomplete cycle after exceeding the defined limits.
+2. **AI Factory:** marks the test as failed, then returns the incomplete-cycle trace to the AI Engineer.
+3. **Tool Guard Middleware:** blocks a test call when pre-validation fails.
+4. **AI Engineer:** corrects the capability mapping or agent behavior after the call is blocked.
+5. **Tool Guard Middleware:** rejects a result when post-validation fails.
+6. **AI Factory:** marks the rejected-result test as failed.
+7. **AI Factory:** detects a failed mandatory evaluation threshold or unacceptable regression relative to the active version, blocks promotion of the candidate version, then returns comparison results to the AI Engineer.
+8. **Enterprise AI Agents Runtime:** returns a readiness error for the new workload to GitLab CI/CD.
+9. **GitLab CI/CD:** restores the previous approved agent version.
 
-**Postconditions:** Enterprise AI Agents Runtime runs the approved agent version; GitLab links the code, configuration, prompts, model profile, MCP capabilities, tests, runtime version. Production-operation principles are described in [C3 AI Agents & Assistans](C3-AI-Agents-&-Assistans).
+**Postconditions:** Enterprise AI Agents Runtime runs the approved agent version; GitLab links the code, configuration, prompts, model profile, MCP capabilities, tests, control-set version, evaluation results, comparison baseline, runtime version. Production-operation principles are described in C3 AI Agents & Assistans.
 
 ### UC-07. Developing, testing, deploying an embedded AI assistant
 
@@ -412,59 +413,60 @@ The use cases describe complete goals of engineering roles. Each scenario step i
 
 **Participants:** AI Engineering AI Agent, Code Reviewer, AI Factory, GitLab, GitLab CI/CD, n8n, Computational Services Runtime, MCP Server, Supabase, PostgreSQL Sandbox, test business application, LLM Proxy, Capability Auth, Tool Guard Middleware, AI Automation Runtime.
 
-**Trigger:** the AI Engineer receives a task to create a new assistant for a business application or change the user-facing capabilities of an existing assistant.
+**Trigger:** the AI Engineer receives a task to create a new assistant for a business application, change the user-facing capabilities of an existing assistant or perform regression verification after a change to the model, prompts, workflow logic, search configuration or RAG-index version.
 
-**Preconditions:** the task defines business scenarios, integration contract, user categories, authorized data, permitted operations; AI Factory provides n8n and test APIs; PostgreSQL Sandbox contains a project copy of memory and session data; Supabase contains test application state.
+**Preconditions:** the task defines business scenarios, integration contract, user categories, authorized data, permitted operations; AI Factory provides n8n and test APIs; PostgreSQL Sandbox contains a project copy of memory and session data; Supabase contains test application state; a versioned control set of conversational and business scenarios, quality criteria, acceptable regression thresholds are defined for the assistant; for RAG scenarios, expected facts and answer sources are defined.
 
 **Main success scenario:**
 
-1. AI Engineer: defines conversational goals, context, permitted actions, errors, streaming response, response-quality criteria.
-2. AI Factory: creates an assistant workspace.
-3. GitLab: creates a branch for the workflow definition, prompts, configuration, integration code, tests.
-4. AI Engineer: selects an independent implementation or delegates development to AI Engineering AI Agent.
-5. AI Engineering AI Agent: returns an implementation plan to the AI Engineer.
-6. AI Engineer: approves the implementation plan.
-7. AI Engineering AI Agent: creates the n8n workflow, prompts, integration code, tests.
-8. GitLab: stores the assistant’s working revision.
-9. AI Engineer: configures Supabase, then starts a test request on behalf of the test business application.
-10. Test business application: sends the request to the test API of AI Automation Runtime.
-11. AI Automation Runtime: starts the test version of the n8n workflow.
-12. n8n: sends the model request to LLM Proxy.
-13. LLM Proxy: forwards the authorized model request to Computational Services Runtime.
-14. Computational Services Runtime: returns the model result to LLM Proxy.
-15. LLM Proxy: returns the validated model result to n8n.
-16. n8n: sends a tool call to MCP Server.
-17. Capability Auth: verifies permission of the user-agent context to use the MCP capability.
-18. Tool Guard Middleware: performs pre-validation, then forwards the authorized call to MCP Server.
-19. MCP Server: executes the authorized capability, then returns the result to Tool Guard Middleware.
-20. Tool Guard Middleware: performs post-validation, then returns the validated result to n8n.
-21. n8n: requests application state and realtime data from Supabase.
-22. Supabase: returns authorized application state and events to n8n.
-23. n8n: requests test memory and session context from PostgreSQL Sandbox.
-24. PostgreSQL Sandbox: returns authorized memory and session data to n8n.
-25. n8n: returns the response stream and authorized-operation results to the test business application.
-26. AI Factory: returns the n8n execution trace, model and MCP calls, state changes, Supabase events, validation results to the AI Engineer.
-27. AI Engineer: verifies the scenarios, then corrects identified defects in a new workflow revision.
-28. GitLab: stores the corrected revision.
-29. AI Engineer: creates a merge request after the acceptance criteria have been met.
-30. GitLab: assigns a Code Reviewer to the merge request.
-31. Code Reviewer: reviews the workflow, integration code, prompts, permissions, test evidence, sensitive-data handling, then returns `approval` or `changes requested`.
-32. AI Engineer: starts GitLab CI/CD after receiving `approval`.
-33. GitLab CI/CD: delivers the approved workflow, configuration, application code to AI Automation Runtime.
-34. AI Automation Runtime: activates the approved version, performs a smoke test, returns integration status and verification results to the AI Engineer.
+1. **AI Engineer:** defines conversational goals, context, permitted actions, errors, streaming response, response-quality criteria.
+2. **AI Factory:** creates an assistant workspace.
+3. **GitLab:** creates a branch for the workflow definition, prompts, configuration, integration code, tests.
+4. **AI Engineer:** selects an independent implementation or delegates development to AI Engineering AI Agent.
+5. **AI Engineering AI Agent:** returns an implementation plan to the AI Engineer.
+6. **AI Engineer:** approves the implementation plan.
+7. **AI Engineering AI Agent:** creates the n8n workflow, prompts, integration code, tests.
+8. **GitLab:** stores the assistant’s working revision.
+9. **AI Engineer:** configures Supabase, then starts the versioned control set of conversational requests and business scenarios on behalf of the test business application.
+10. **Test business application:** sends the current control-scenario request to the test API of AI Automation Runtime.
+11. **AI Automation Runtime:** starts the test version of the n8n workflow.
+12. **n8n:** sends the model request to LLM Proxy.
+13. **LLM Proxy:** forwards the authorized model request to Computational Services Runtime.
+14. **Computational Services Runtime:** returns the model result to LLM Proxy.
+15. **LLM Proxy:** returns the validated model result to n8n.
+16. **n8n:** sends a tool call to MCP Server.
+17. **Capability Auth:** verifies permission of the user-agent context to use the MCP capability.
+18. **Tool Guard Middleware:** performs pre-validation, then forwards the authorized call to MCP Server.
+19. **MCP Server:** executes the authorized capability, then returns the result to Tool Guard Middleware.
+20. **Tool Guard Middleware:** performs post-validation, then returns the validated result to n8n.
+21. **n8n:** requests application state and realtime data from Supabase.
+22. **Supabase:** returns authorized application state and events to n8n.
+23. **n8n:** requests test memory and session context from PostgreSQL Sandbox.
+24. **PostgreSQL Sandbox:** returns authorized memory and session data to n8n.
+25. **n8n:** returns the response stream and authorized-operation results to the test business application.
+26. **AI Factory:** returns the n8n execution traces, model and MCP calls, state changes, Supabase events, validation and evaluation results to the AI Engineer; for RAG scenarios, it additionally verifies that the response is supported by the retrieved context and expected sources.
+27. **AI Engineer:** compares the candidate-version results with the active version, verifies the quality criteria and regression results, then corrects identified defects in a new workflow revision.
+28. **GitLab:** stores the corrected revision.
+29. **AI Engineer:** creates a merge request after the acceptance criteria and mandatory evaluation thresholds have been met and no unacceptable regression relative to the active version has been detected.
+30. **GitLab:** assigns a Code Reviewer to the merge request.
+31. **Code Reviewer:** reviews the workflow, integration code, prompts, permissions, test evidence, evaluation results, sensitive-data handling, then returns approval or changes requested.
+32. **AI Engineer:** starts GitLab CI/CD after receiving approval.
+33. **GitLab CI/CD:** delivers the approved workflow, configuration, application code to AI Automation Runtime.
+34. **AI Automation Runtime:** activates the approved version, performs a smoke test, returns integration status and verification results to the AI Engineer.
 
 **Alternative scenarios:**
 
-1. Supabase: returns an incompatible-schema error to n8n.
-2. GitLab CI/CD: blocks delivery until the approved Supabase migration is applied.
-3. LLM Proxy: rejects the model request or result under guardrail policies.
-4. n8n: returns the predefined safe message to the test business application.
-5. Capability Auth: denies a business operation for the test user-agent context.
-6. n8n: executes the configured denial-handling branch.
-7. AI Automation Runtime: returns a smoke-test error to GitLab CI/CD.
-8. GitLab CI/CD: keeps the previous approved workflow version active.
+1. **Supabase:** returns an incompatible-schema error to n8n.
+2. **GitLab CI/CD:** blocks delivery until the approved Supabase migration is applied.
+3. **LLM Proxy:** rejects the model request or result under guardrail policies.
+4. **n8n:** returns the predefined safe message to the test business application.
+5. **Capability Auth:** denies a business operation for the test user-agent context.
+6. **n8n:** executes the configured denial-handling branch.
+7. **AI Factory:** detects a failed mandatory evaluation threshold, insufficient support of the response by the required context and sources or unacceptable regression relative to the active version, then blocks promotion of the new assistant version.
+8. **AI Automation Runtime:** returns a smoke-test error to GitLab CI/CD.
+9. **GitLab CI/CD:** keeps the previous approved workflow version active.
 
-**Postconditions:** AI Automation Runtime provides the approved assistant version to the business application; GitLab links the workflow, prompts, integration code, application-data schema, model and MCP policies to the delivery results.
+**Postconditions:** AI Automation Runtime provides the approved assistant version to the business application; GitLab links the workflow, prompts, integration code, application-data schema, model and MCP policies, control-set version, evaluation results, comparison baseline to the delivery results.
 
 ### UC-08. Developing, testing, deploying an n8n workflow
 
@@ -740,6 +742,66 @@ The use cases describe complete goals of engineering roles. Each scenario step i
 7. AI Evolution Agent: prepares a new revision based on the comments or proposes a correction or rollback when production degradation is detected.
 
 **Postconditions:** Agent Data Store contains the approved Shared Skill version with provenance, evaluation, approvals, visibility scope, promotion history; Skills MCP Server provides it to authorized target agents; AI Evolution Agent receives subsequent usage evidence for effect evaluation.
+
+### UC-13. Developing, testing, deploying LLM Proxy guardrails
+
+**Goal:** create or change a validation policy, validator or related Guardrails configuration, verify positive and negative scenarios, apply the approved version in the production LLM Proxy.
+
+**Primary actor:** AI Engineer.
+
+**Participants:** AI Engineering AI Agent, Code Reviewer, GitLab, GitLab CI/CD, AI Factory, test LLM Proxy, Model API Server, Guardrails, Validation Policy Loader, Model Router, PostgreSQL Sandbox, validation models, guardrail services, Computational Services Runtime, Logging and Monitoring Service.
+
+**Trigger:** the AI Engineer receives a task to create a new guard or change an existing validator, validation policy, threshold, validation-chain composition or execution order for a defined model scenario.
+
+**Preconditions:** the guard scope, pre_call, during_call or post_call modes, expected actions for positive and negative validation results, acceptable thresholds are defined; PostgreSQL Sandbox contains a project copy of Validations; a versioned control set of permitted and prohibited model requests and responses is prepared for the policy under change; for an existing policy, active-version results are recorded as the regression-comparison baseline.
+
+**Main success scenario:**
+
+1. **AI Engineer:** defines the guard scope, model-scenario types, validation modes, expected decisions, thresholds, error-handling rules.
+2. **GitLab:** creates a working branch for validator code, policy configuration, test scenarios.
+3. **AI Engineer:** selects an independent implementation or delegates development to AI Engineering AI Agent.
+4. **AI Engineering AI Agent:** returns an implementation plan to the AI Engineer.
+5. **AI Engineer:** approves the implementation plan.
+6. **AI Engineering AI Agent:** creates or changes deterministic validators, Guardrails configuration, Validation Policy Loader bindings, tests.
+7. **GitLab:** stores the working implementation and configuration revision.
+8. **AI Factory:** starts a test LLM Proxy using the candidate Guardrails version.
+9. **Validation Policy Loader:** retrieves the candidate Validations configuration from PostgreSQL Sandbox, then builds the assigned validation chains.
+10. **AI Engineer:** starts the versioned control set of permitted and prohibited model requests and responses.
+11. **Model API Server:** receives the current test model request, then forwards it to Guardrails.
+12. **Guardrails:** executes the assigned pre_call chain; deterministic validators, guardrail services, validation models return validation results.
+13. **Guardrails:** executes checks configured for during_call in parallel with the model request through Model Router.
+14. **Model Router:** sends the permitted request to the assigned model, then returns the model result to Guardrails.
+15. **Guardrails:** executes the assigned post_call chain, then applies the policy-defined action — allow, block, mask or normalize the result.
+16. **AI Factory:** compares the actual Guardrails decision with the expected result for each control scenario.
+17. **AI Factory:** when streaming output is used, separately verifies processing of streamed chunks and the final response by the configured streaming mechanism.
+18. **AI Factory:** returns control-set results, individual validator decisions, triggered rules, errors, validation duration, comparison of the candidate version with the active version to the AI Engineer.
+19. **AI Engineer:** analyzes the results, resolves defects, repeats the control set until the acceptance criteria have been met.
+20. **GitLab:** stores the corrected revision and test results.
+21. **AI Engineer:** creates a merge request after mandatory checks have passed and no unacceptable regression relative to the active version has been detected.
+22. **GitLab:** assigns a Code Reviewer to the merge request.
+23. **Code Reviewer:** reviews validator code, policy configuration, validation-chain order, thresholds, test evidence, failure handling, then returns approval or changes requested.
+24. **AI Engineer:** starts GitLab CI/CD after receiving approval.
+25. **GitLab CI/CD:** executes automated tests, then builds the approved LLM Proxy or related Guardrails Python module; for a policy-only change, records and publishes the approved Validations configuration version.
+26. **Computational Services Runtime:** applies the approved LLM Proxy, validator or validation-policy version.
+27. **GitLab CI/CD:** sends positive and negative control requests through the production Model API Server.
+28. **Guardrails:** executes the production validation chain, then returns the expected decisions for the control requests.
+29. **Computational Services Runtime:** returns the LLM Proxy version, policy version, control-check results to the AI Engineer.
+30. **Logging and Monitoring Service:** receives logs, metrics, Guardrails execution results from the production environment.
+
+**Alternative scenarios:**
+
+1. **Guardrails:** permits a request or result that the control scenario defines as prohibited.
+2. **AI Factory:** marks the verification as failed, then blocks promotion of the candidate version.
+3. **Guardrails:** blocks or modifies a permitted control request or result.
+4. **AI Factory:** records unacceptable regression relative to the active version, then returns comparison results to the AI Engineer.
+5. **Validation Policy Loader:** returns an error for a missing, incompatible or invalid policy configuration.
+6. **AI Factory:** stops the test run until the Validations configuration is corrected.
+7. **Guardrail service or validation model:** returns an error, timeout or unavailable status.
+8. **Guardrails:** applies the action configured for that failure, while AI Factory verifies that the result complies with the policy.
+9. **AI Factory:** detects validation-chain execution time above the permitted threshold, then blocks promotion of the candidate version.
+10. **GitLab CI/CD:** receives a failed production control-check result, then restores the previous approved LLM Proxy, validator or policy version.
+
+**Postconditions:** Computational Services Runtime uses the approved Guardrails and validation-policy version; GitLab links validator code, Validations configuration, control-set version, test and regression-comparison results, Code Reviewer decision, LLM Proxy version, production control-check result.
 
 ## Development and deployment security
 
